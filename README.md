@@ -1,6 +1,6 @@
 # Сайт веб-студии (Jekyll, GitHub Pages)
 
-Двуязычный сайт: английский в корне (`/services/`), украинский в `/uk/` (`/uk/services/`).
+Двуязычный сайт: украинский в корне (`/services/`), английский в `/en/` (`/en/services/`).
 
 ## Где что лежит
 
@@ -11,7 +11,7 @@
 | Кейсы (портфолио) | `_data/cases.yml` + картинки в `assets/work/` |
 | Шапка / подвал | `_includes/header.html`, `_includes/footer.html` |
 | Разметка страниц (общая для обоих языков) | `_includes/pages/*.html` |
-| Сами страницы (только front matter) | `index.html`, `services/index.html`, … `uk/…` |
+| Сами страницы (только front matter) | `index.html`, `services/index.html`, … `en/…` |
 | Стили / скрипты | `assets/css/main.css`, `assets/js/main.js` |
 
 Чтобы поменять текст, правьте YAML: разметку трогать не нужно.

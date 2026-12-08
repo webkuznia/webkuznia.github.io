@@ -1,10 +1,10 @@
 ---
 layout: default
-lang: en
+lang: uk
 ref: "404"
 permalink: /404.html
 ---
-{%- assign t = site.data.en -%}{%- assign u = site.data.uk -%}
+{%- assign t = site.data.uk -%}{%- assign e = site.data.en -%}
 <section class="nf" data-enter aria-labelledby="nf-title">
   <div class="wrap">
     <p class="nf__code" aria-hidden="true">404</p>
@@ -12,7 +12,7 @@ permalink: /404.html
     <p class="phero__lead" style="margin-top:20px">{{ t.notfound.lead }}</p>
     <div class="btn-row" style="margin-top:32px">
       <a class="btn btn--primary" href="{{ '/' | relative_url }}">{{ t.notfound.home }}</a>
-      <a class="btn btn--ghost" href="{{ '/uk/' | relative_url }}" lang="uk">{{ u.notfound.home }}</a>
+      <a class="btn btn--ghost" href="{{ '/en/' | relative_url }}" lang="en">{{ e.notfound.home }}</a>
     </div>
   </div>
 </section>

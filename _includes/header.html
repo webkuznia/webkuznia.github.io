@@ -1,4 +1,4 @@
-{%- if page.lang == 'uk' -%}{%- assign alt_url = page.url | remove_first: '/uk' -%}{%- else -%}{%- assign alt_url = '/uk' | append: page.url -%}{%- endif -%}
+{%- if page.lang == 'en' -%}{%- assign alt_url = page.url | remove_first: '/en' -%}{%- else -%}{%- assign alt_url = '/en' | append: page.url -%}{%- endif -%}
 <header class="site-header" data-header>
   <div class="wrap site-header__in">
     <a class="brand" href="{{ L | append: '/' | relative_url }}" aria-label="{{ site.title }} — {{ t.ui.home }}">
@@ -20,9 +20,9 @@
       {%- if page.ref != '404' %}
       <div class="lang" role="group" aria-label="{{ t.ui.lang_label }}">
         {%- if page.lang == 'en' %}
-        <span class="lang__item is-current" aria-current="true">EN</span><a class="lang__item" href="{{ alt_url | relative_url }}" hreflang="uk" lang="uk" title="Українська">UA</a>
+        <a class="lang__item" href="{{ alt_url | relative_url }}" hreflang="uk" lang="uk" title="Українська">UA</a><span class="lang__item is-current" aria-current="true">EN</span>
         {%- else %}
-        <a class="lang__item" href="{{ alt_url | relative_url }}" hreflang="en" lang="en" title="English">EN</a><span class="lang__item is-current" aria-current="true">UA</span>
+        <span class="lang__item is-current" aria-current="true">UA</span><a class="lang__item" href="{{ alt_url | relative_url }}" hreflang="en" lang="en" title="English">EN</a>
         {%- endif %}
       </div>
       {%- endif %}

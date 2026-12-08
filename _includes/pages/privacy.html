@@ -1,5 +1,5 @@
 {%- assign t = site.data[page.lang] -%}
-{%- if page.lang == 'uk' -%}{%- assign L = '/uk' -%}{%- else -%}{%- assign L = '' -%}{%- endif -%}
+{%- if page.lang == 'en' -%}{%- assign L = '/en' -%}{%- else -%}{%- assign L = '' -%}{%- endif -%}
 {% include page-hero.html hero=t.privacy_page.hero %}
 
 <section class="sec" style="padding-top:0" aria-label="{{ t.privacy_page.hero.crumb }}">

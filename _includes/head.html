@@ -1,5 +1,5 @@
 {%- assign meta = t.meta[page.ref] -%}
-{%- if page.lang == 'uk' -%}{%- assign alt_url = page.url | remove_first: '/uk' -%}{%- assign en_url = alt_url -%}{%- assign uk_url = page.url -%}{%- else -%}{%- assign alt_url = '/uk' | append: page.url -%}{%- assign en_url = page.url -%}{%- assign uk_url = alt_url -%}{%- endif -%}
+{%- if page.lang == 'en' -%}{%- assign alt_url = page.url | remove_first: '/en' -%}{%- assign en_url = page.url -%}{%- assign uk_url = alt_url -%}{%- else -%}{%- assign alt_url = '/en' | append: page.url -%}{%- assign en_url = alt_url -%}{%- assign uk_url = page.url -%}{%- endif -%}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.ref == 'home' %}{{ site.title }} — {{ meta.title }}{% else %}{{ meta.title }} — {{ site.title }}{% endif %}</title>
@@ -11,7 +11,7 @@
 {%- if page.ref != '404' %}
 <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
 <link rel="alternate" hreflang="uk" href="{{ uk_url | absolute_url }}">
-<link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ uk_url | absolute_url }}">
 {%- endif %}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.title }}">
