@@ -18,13 +18,13 @@ nav:
   - { ref: contacts, label: "Contacts", href: "/contacts/" }
 
 meta:
-  home: { title: "Web development studio for sites and stores", description: "Websites, landing pages and online stores on WordPress, WooCommerce, OpenCart, Framer and more. Redesigns, bug fixes, payment and CRM integrations. Building for the web since 2008." }
+  home: { title: "Web development studio for sites and stores", description: "Websites, landing pages and online stores on WordPress, WooCommerce, OpenCart, Framer and more. Redesigns, bug fixes, payment and CRM integrations. Building for the web since 2018." }
   services: { title: "Services", description: "New sites, landing pages, online stores, redesigns, bug fixes, payment and CRM integrations, Google Ads and tracking, AI-built project rescue and ongoing support." }
   work: { title: "Selected work", description: "Live sites built from scratch for agencies, law firms, travel, retail and B2B clients in Australia, the UK, Europe, the US and Ukraine." }
   platforms: { title: "Platforms", description: "WordPress, WooCommerce, OpenCart, Elementor, Gutenberg, Framer, Webflow, HubSpot and custom code. We pick the platform for the job, not the other way round." }
   process: { title: "How we work", description: "From the first message to launch and support: a written estimate, staging previews, fixed milestones and code you own." }
   pricing: { title: "Pricing", description: "Starting prices for landing pages, corporate sites, online stores, fixes and monthly support. A written estimate within one working day." }
-  about: { title: "About the studio", description: "A small web studio led by full-stack developer Volodymyr Briatko, building sites and stores since 2008 for clients across four continents." }
+  about: { title: "About the studio", description: "A small web studio led by full-stack developer Volodymyr Briatko, building sites and stores since 2018 for clients across four continents." }
   faq: { title: "FAQ", description: "Answers on timelines, prices, platforms, access, payment, hosting and support for website projects." }
   contacts: { title: "Contacts", description: "Message the studio on Telegram or by email. Replies within one working day." }
   privacy: { title: "Privacy", description: "How this site handles your data: no tracking cookies, no analytics, no forms." }
@@ -55,14 +55,14 @@ close:
 
 home:
   hero:
-    eyebrow: "Web development studio · since 2008"
+    eyebrow: "Web development studio · since 2018"
     title_a: "Websites and online stores,"
     title_em: "built by hand"
     title_b: "on any platform."
     lead: "New sites, redesigns, stores on WooCommerce and OpenCart, bug fixes, payment and CRM integrations. One senior developer writes every line, so nothing gets lost between managers."
     cta2: "See the work"
     facts:
-      - { n: "18 yrs", l: "building for the web" }
+      - { n: "8 yrs", l: "as a studio" }
       - { n: "50+", l: "sites launched" }
       - { n: "4", l: "continents of clients" }
       - { n: "24 h", l: "to a written estimate" }
@@ -209,7 +209,7 @@ work_page:
     crumb: "Work"
     eyebrow: "Selected work"
     title: "Fourteen live sites, built from scratch."
-    lead: "A selection of the 50+ sites launched since 2008. Hover a screen to scroll the real page, click to open it live. Some of our best work is under NDA and not shown here."
+    lead: "A selection of the 50+ sites we have launched. Hover a screen to scroll the real page, click to open it live. Some of our best work is under NDA and not shown here."
     facts:
       - { n: "50+", l: "sites launched" }
       - { n: "14", l: "shown here" }
@@ -340,7 +340,7 @@ about_page:
     title: "A small studio with a long history."
     lead: "The studio is led by Volodymyr Briatko, a full-stack developer from Mykolaiv, Ukraine. He wrote his first HTML template for a client in 2008 and has been shipping sites and stores ever since."
     facts:
-      - { n: "2008", l: "first client site" }
+      - { n: "2018", l: "studio founded" }
       - { n: "50+", l: "sites launched" }
       - { n: "6 yrs", l: "in e-commerce" }
   story:
