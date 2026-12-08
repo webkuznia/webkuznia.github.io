@@ -296,18 +296,18 @@ pricing_page:
   from: "from"
   plans:
     - name: "Landing page"
-      price: "$600"
+      price: "$300"
       note: "One page for one offer, ready for ads."
       points: ["Design in Figma", "Mobile-first build", "Form to email or CRM", "GA4 and GTM setup", "1–2 weeks"]
       cta: "Order a landing page"
     - name: "Corporate site"
-      price: "$1,500"
+      price: "$800"
       note: "5–10 pages your team can edit."
       points: ["Design for every page", "WordPress or Framer", "Blog and cases", "Two languages on request", "3–5 weeks"]
       cta: "Order a corporate site"
       dark: true
     - name: "Online store"
-      price: "$2,500"
+      price: "$1,000"
       note: "WooCommerce or OpenCart, ready to sell."
       points: ["Catalogue and filters", "Payments and delivery", "CRM and feeds", "GA4 e-commerce", "5–10 weeks"]
       cta: "Order an online store"
