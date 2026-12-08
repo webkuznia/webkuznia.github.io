@@ -6,7 +6,7 @@
       <p class="close__lead">{{ t.close.lead }}</p>
       <div class="btn-row">
         <a class="btn btn--primary btn--lg" href="https://t.me/{{ site.contact.telegram }}" target="_blank" rel="noopener"><img src="{{ '/assets/icons/telegram.svg' | relative_url }}" alt="" width="20" height="20"> {{ t.ui.cta_telegram }}</a>
-        <a class="btn btn--ghost btn--lg" href="{{ L | append: '/contacts/' | relative_url }}">{{ t.close.form }}</a>
+        <a class="btn btn--ghost btn--lg" href="mailto:{{ site.contact.email }}"><img src="{{ '/assets/icons/gmail.svg' | relative_url }}" alt="" width="20" height="20"> {{ t.close.form }}</a>
       </div>
     </div>
   </div>

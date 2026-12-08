@@ -60,38 +60,4 @@
       cards.forEach((c) => c.classList.toggle('is-hidden', tag !== 'all' && !c.dataset.tags.split(' ').includes(tag)));
     });
   }
-
-  // Contact form: validates, then opens the visitor's mail app with the brief filled in
-  const form = document.querySelector('[data-brief]');
-  if (form) {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      let ok = true;
-      form.querySelectorAll('[required]').forEach((f) => {
-        const wrap = f.closest('.field');
-        const err = wrap && wrap.querySelector('.field__err');
-        const bad = !f.value.trim();
-        if (wrap) wrap.classList.toggle('has-err', bad);
-        if (err) err.textContent = bad ? (f.dataset.err || '') : '';
-        f.setAttribute('aria-invalid', String(bad));
-        if (bad && ok) { f.focus(); ok = false; }
-      });
-      if (!ok) return;
-      const d = new FormData(form);
-      const types = d.getAll('type').join(', ');
-      const lines = [
-        `${form.dataset.lName}: ${d.get('name')}`,
-        `${form.dataset.lContact}: ${d.get('contact')}`,
-        types && `${form.dataset.lType}: ${types}`,
-        d.get('budget') && `${form.dataset.lBudget}: ${d.get('budget')}`,
-        d.get('site') && `${form.dataset.lSite}: ${d.get('site')}`,
-        '',
-        d.get('message'),
-      ].filter((x) => x !== null && x !== false && x !== undefined);
-      const subject = `${form.dataset.subject} — ${d.get('name')}`;
-      location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
-      const done = form.querySelector('.form__done');
-      if (done) done.hidden = false;
-    });
-  }
 })();

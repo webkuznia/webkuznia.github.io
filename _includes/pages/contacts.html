@@ -1,12 +1,11 @@
 {%- assign t = site.data[page.lang] -%}
 {%- if page.lang == 'uk' -%}{%- assign L = '/uk' -%}{%- else -%}{%- assign L = '' -%}{%- endif -%}
 {%- assign cp = t.contacts_page -%}
-{%- assign f = cp.form -%}
 {% include page-hero.html hero=cp.hero %}
 
-<section class="sec" style="padding-top:0" aria-labelledby="brief-title">
-  <div class="wrap contact-layout">
-    <div class="channels">
+<section class="sec" style="padding-top:0" aria-label="{{ cp.hero.crumb }}">
+  <div class="wrap">
+    <div class="channels channels--row">
       <a class="channel" href="https://t.me/{{ site.contact.telegram }}" target="_blank" rel="noopener">
         <img src="{{ '/assets/icons/telegram.svg' | relative_url }}" alt="" width="36" height="36">
         <div><span>{{ cp.tg_label }}</span><strong>@{{ site.contact.telegram }}</strong><span>{{ cp.tg_note }}</span></div>
@@ -23,45 +22,5 @@
         <span class="channel__arrow" aria-hidden="true">↗</span>
       </a>
     </div>
-
-    <form class="form" data-brief novalidate data-to="{{ site.contact.email }}" data-subject="{{ f.subject }}" data-l-name="{{ f.name }}" data-l-contact="{{ f.contact }}" data-l-type="{{ f.type }}" data-l-budget="{{ f.budget }}" data-l-site="{{ f.site }}">
-      <h2 id="brief-title" style="font-size:1.7rem">{{ f.title }}</h2>
-      <div class="form__row">
-        <div class="field">
-          <label for="f-name">{{ f.name }}</label>
-          <input id="f-name" name="name" autocomplete="name" required data-err="{{ f.name_err }}" aria-describedby="f-name-err">
-          <span class="field__err" id="f-name-err" aria-live="polite"></span>
-        </div>
-        <div class="field">
-          <label for="f-contact">{{ f.contact }}</label>
-          <input id="f-contact" name="contact" autocomplete="email" required data-err="{{ f.contact_err }}" aria-describedby="f-contact-err">
-          <span class="field__err" id="f-contact-err" aria-live="polite"></span>
-        </div>
-      </div>
-      <fieldset class="field pills">
-        <legend>{{ f.type }}</legend>
-        {%- for x in f.types %}
-        <label><input type="checkbox" name="type" value="{{ x }}"><span>{{ x }}</span></label>
-        {%- endfor %}
-      </fieldset>
-      <div class="form__row">
-        <div class="field">
-          <label for="f-budget">{{ f.budget }}</label>
-          <select id="f-budget" name="budget">{% for b in f.budgets %}<option>{{ b }}</option>{% endfor %}</select>
-        </div>
-        <div class="field">
-          <label for="f-site">{{ f.site }}</label>
-          <input id="f-site" name="site" type="url" inputmode="url" placeholder="https://">
-        </div>
-      </div>
-      <div class="field">
-        <label for="f-msg">{{ f.message }}</label>
-        <textarea id="f-msg" name="message" required data-err="{{ f.message_err }}" aria-describedby="f-msg-err"></textarea>
-        <span class="field__err" id="f-msg-err" aria-live="polite"></span>
-      </div>
-      <div><button class="btn btn--primary btn--lg" type="submit">{{ f.submit }}</button></div>
-      <p class="form__note">{{ f.note }}</p>
-      <p class="form__done" hidden role="status">{{ f.done }} <a class="link" href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>.</p>
-    </form>
   </div>
 </section>

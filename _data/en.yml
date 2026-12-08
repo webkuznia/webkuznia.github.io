@@ -26,8 +26,8 @@ meta:
   pricing: { title: "Pricing", description: "Starting prices for landing pages, corporate sites, online stores, fixes and monthly support. A written estimate within one working day." }
   about: { title: "About the studio", description: "A small web studio led by full-stack developer Volodymyr Briatko, building sites and stores since 2008 for clients across four continents." }
   faq: { title: "FAQ", description: "Answers on timelines, prices, platforms, access, payment, hosting and support for website projects." }
-  contacts: { title: "Contacts", description: "Message the studio on Telegram or email, or send a short brief. Replies within one working day." }
-  privacy: { title: "Privacy", description: "How this site handles your data: no tracking cookies, no analytics, and your brief stays in your email." }
+  contacts: { title: "Contacts", description: "Message the studio on Telegram or by email. Replies within one working day." }
+  privacy: { title: "Privacy", description: "How this site handles your data: no tracking cookies, no analytics, no forms." }
   "404": { title: "Page not found", description: "This page does not exist." }
 
 footer:
@@ -51,7 +51,7 @@ close:
   eyebrow: "Next step"
   title: "Tell us what you need built."
   lead: "A link, a screenshot or three lines in Telegram is enough to start. You get an honest estimate within one working day."
-  form: "Send a brief"
+  form: "Write an email"
 
 home:
   hero:
@@ -396,7 +396,7 @@ contacts_page:
     crumb: "Contacts"
     eyebrow: "Contacts"
     title: "Write. You'll talk to the developer."
-    lead: "Telegram is the fastest. Email works too. Or fill the short brief and your mail app opens with everything ready to send."
+    lead: "Telegram is the fastest. Email works too: send a link, a screenshot or a few lines about the task."
     facts:
       - { n: "24 h", l: "reply on working days" }
       - { n: "UTC+2", l: "Kyiv time" }
@@ -407,32 +407,15 @@ contacts_page:
   mail_note: "For briefs, files and documents"
   gh_label: "GitHub"
   gh_note: "Public plugins and code samples"
-  form:
-    title: "Short brief"
-    name: "Your name"
-    name_err: "Please add your name"
-    contact: "Email or Telegram"
-    contact_err: "Please add a way to reach you"
-    type: "What do you need?"
-    types: ["New website", "Landing page", "Online store", "Redesign", "Bug fix", "Integration", "Google Ads", "Support"]
-    budget: "Budget"
-    budgets: ["Not sure yet", "Under $1,000", "$1,000–3,000", "$3,000–10,000", "$10,000+"]
-    site: "Current site, if any"
-    message: "A few words about the project"
-    message_err: "Please describe the task in a sentence or two"
-    submit: "Open in my mail app"
-    note: "The form doesn't store anything: it opens your email app with the brief filled in."
-    done: "Your mail app should now be open with the brief. If it didn't open, write to"
-    subject: "Project brief"
 
 privacy_page:
   hero:
     crumb: "Privacy"
     eyebrow: "Privacy"
     title: "Privacy notice."
-    lead: "Short version: this site doesn't track you, doesn't set advertising cookies and doesn't store anything you type."
+    lead: "Short version: this site doesn't track you, doesn't set advertising cookies and doesn't collect any data."
   body:
-    - { h: "What we collect", p: "Nothing through this site. There are no analytics, advertising pixels or tracking cookies. The brief form opens your own email app and sends nothing by itself." }
+    - { h: "What we collect", p: "Nothing through this site. There are no forms, analytics, advertising pixels or tracking cookies." }
     - { h: "When you write to us", p: "Messages you send by email or Telegram are used only to answer you and to work on your project. They are not shared or sold." }
     - { h: "Third parties", p: "Fonts are served by Google Fonts. Case images link to live client sites, which have their own privacy policies." }
     - { h: "Your rights", p: "You can ask what we hold about you, or ask us to delete it, at any time by email." }
