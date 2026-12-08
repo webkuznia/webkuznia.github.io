@@ -36,7 +36,7 @@ footer:
   services: "Services"
   elsewhere: "Elsewhere"
   where: "Where"
-  where_text: "Mykolaiv, Ukraine. Working remotely with clients in Australia, the UK, Europe and the US."
+  where_text: "Ukraine. Working remotely with clients in Australia, the UK, Europe and the US."
   rights: "All rights reserved"
   privacy: "Privacy"
   service_links:
@@ -338,7 +338,7 @@ about_page:
     crumb: "About"
     eyebrow: "About the studio"
     title: "A small studio with a long history."
-    lead: "The studio is led by Volodymyr Briatko, a full-stack developer from Mykolaiv, Ukraine. He wrote his first HTML template for a client in 2008 and has been shipping sites and stores ever since."
+    lead: "The studio is led by Volodymyr Briatko, a full-stack developer from Ukraine. He wrote his first HTML template for a client in 2008 and has been shipping sites and stores ever since."
     facts:
       - { n: "2018", l: "studio founded" }
       - { n: "50+", l: "sites launched" }
