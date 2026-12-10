@@ -31,10 +31,10 @@
         <div class="btn-row" style="margin-top:28px"><a class="btn btn--accent" href="https://t.me/{{ site.contact.telegram }}" target="_blank" rel="noopener">{{ wp.nda.cta }}</a></div>
       </div>
     </div>
-    <ul class="logos" style="border-color:var(--dark-line)">
+    <ul class="logos">
       {%- assign logos = "woocommerce:WooCommerce,OC:OpenCart,stripe:Stripe,applepay:Apple Pay,googlepay:Google Pay,googletagmanager:Tag Manager" | split: ',' -%}
       {%- for l in logos %}{%- assign p = l | split: ':' -%}
-      <li style="border-color:var(--dark-line)">{% if p[0] == 'OC' %}<span class="glyph" aria-hidden="true" style="background:var(--on-dark);color:var(--ink)">OC</span>{% else %}<img src="{{ '/assets/icons/' | append: p[0] | append: '.svg' | relative_url }}" alt="" width="26" height="26" style="{% if p[0] == 'applepay' %}filter:invert(1){% endif %}">{% endif %}{{ p[1] }}</li>
+      <li>{% if p[0] == 'OC' %}<span class="glyph" aria-hidden="true">OC</span>{% else %}<img src="{{ '/assets/icons/' | append: p[0] | append: '.svg' | relative_url }}" alt="" width="26" height="26">{% endif %}{{ p[1] }}</li>
       {%- endfor %}
     </ul>
   </div>
