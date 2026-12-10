@@ -21,6 +21,7 @@ for (const f of fs.readdirSync(path.join(root, '_data'))) {
 
 const engine = new Liquid({ root: [path.join(root, '_includes')], extname: '', jekyllInclude: true, strictFilters: true });
 engine.registerFilter('relative_url', (u) => site.baseurl + (String(u).startsWith('/') ? u : '/' + u));
+engine.registerFilter('jsonify', (v) => JSON.stringify(v));
 engine.registerFilter('absolute_url', (u) => site.url + site.baseurl + (String(u).startsWith('/') ? u : '/' + u));
 
 const skip = new Set(['_dev', '_data', '_includes', '_layouts', 'assets', 'node_modules', '.git', '_site']);
@@ -30,7 +31,7 @@ const pages = [];
     if (skip.has(e.name) || e.name.startsWith('.')) continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) walk(p);
-    else if (e.name.endsWith('.html')) pages.push(p);
+    else if (/\.(html|xml|txt)$/.test(e.name)) pages.push(p);
   }
 })(root);
 
@@ -40,8 +41,8 @@ for (const file of pages) {
   const { data, content } = matter(fs.readFileSync(file, 'utf8'));
   const page = { ...data, url: data.permalink };
   const body = await engine.parseAndRender(content, { site, page });
-  const layout = fs.readFileSync(path.join(root, '_layouts', (data.layout || 'default') + '.html'), 'utf8');
-  const html = await engine.parseAndRender(layout, { site, page, content: body });
+  const html = data.layout === null ? body.trimStart()
+    : await engine.parseAndRender(fs.readFileSync(path.join(root, '_layouts', (data.layout || 'default') + '.html'), 'utf8'), { site, page, content: body });
   const dest = path.join(out, page.url.endsWith('/') ? page.url + 'index.html' : page.url);
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.writeFileSync(dest, html);
@@ -50,7 +51,7 @@ fs.cpSync(path.join(root, 'assets'), path.join(out, 'assets'), { recursive: true
 console.log(`Built ${pages.length} pages into _dev/_site`);
 
 if (process.argv.includes('--serve')) {
-  const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png' };
+  const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.xml': 'application/xml', '.txt': 'text/plain' };
   const port = Number(process.env.PORT || 4000);
   http.createServer((req, res) => {
     let p = decodeURIComponent(req.url.split('?')[0]);

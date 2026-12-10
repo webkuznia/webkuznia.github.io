@@ -12,7 +12,6 @@ nav:
   - { ref: work, label: "Work", href: "/work/" }
   - { ref: process, label: "Process", href: "/process/" }
   - { ref: pricing, label: "Pricing", href: "/pricing/" }
-  - { ref: about, label: "About", href: "/about/" }
   - { ref: faq, label: "FAQ", href: "/faq/" }
   - { ref: contacts, label: "Contacts", href: "/contacts/" }
 

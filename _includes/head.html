@@ -27,3 +27,6 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <script>document.documentElement.classList.add('js')</script>
+{%- if page.ref == "home" %}
+{% include schema-org.html %}
+{%- endif %}

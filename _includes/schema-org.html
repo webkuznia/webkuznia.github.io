@@ -1,0 +1,19 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "{{ '/' | absolute_url }}#organization",
+  "name": "{{ site.title }}",
+  "url": "{{ '/' | absolute_url }}",
+  "logo": "{{ '/assets/logo/webkuznia-avatar-512.png' | absolute_url }}",
+  "image": "{{ '/assets/share.jpg' | absolute_url }}",
+  "description": {{ t.meta.home.description | jsonify }},
+  "foundingDate": "{{ site.since }}",
+  "email": "mailto:{{ site.contact.email }}",
+  "founder": { "@type": "Person", "name": {% if page.lang == 'en' %}"Volodymyr Briatko"{% else %}"Володимир Брятко"{% endif %} },
+  "address": { "@type": "PostalAddress", "addressCountry": "UA" },
+  "areaServed": ["UA", "EU", "GB", "US", "AU"],
+  "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "email": "{{ site.contact.email }}", "url": "https://t.me/{{ site.contact.telegram }}", "availableLanguage": ["Ukrainian", "English"] },
+  "sameAs": ["{{ site.contact.github }}", "https://t.me/{{ site.contact.telegram }}", "https://github.com/webkuznia"]
+}
+</script>

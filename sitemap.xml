@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- assign paths = "/" | split: "," -%}
+{%- for item in site.data.uk.nav %}{%- assign paths = paths | push: item.href -%}{%- endfor -%}
+{%- assign paths = paths | push: "/privacy/" -%}
+{%- for p in paths %}
+{%- if p == "/" %}{%- assign en = "/en/" -%}{%- else %}{%- assign en = "/en" | append: p -%}{%- endif %}
+  <url>
+    <loc>{{ p | absolute_url }}</loc>
+    <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="{{ p | absolute_url }}"/>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ en | absolute_url }}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ p | absolute_url }}"/>
+  </url>
+  <url>
+    <loc>{{ en | absolute_url }}</loc>
+    <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="{{ p | absolute_url }}"/>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ en | absolute_url }}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ p | absolute_url }}"/>
+  </url>
+{%- endfor %}
+</urlset>

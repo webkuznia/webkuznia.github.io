@@ -12,7 +12,6 @@ nav:
   - { ref: work, label: "Роботи", href: "/work/" }
   - { ref: process, label: "Процес", href: "/process/" }
   - { ref: pricing, label: "Ціни", href: "/pricing/" }
-  - { ref: about, label: "Про студію", href: "/about/" }
   - { ref: faq, label: "FAQ", href: "/faq/" }
   - { ref: contacts, label: "Контакти", href: "/contacts/" }
 
