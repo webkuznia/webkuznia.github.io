@@ -96,39 +96,6 @@
   </div>
 </section>
 
-<section class="statement" aria-label="{{ h.statement.name }}">
-  <div class="wrap">
-    <p class="statement__text" data-words data-highlight="{{ h.statement.highlight }}">{{ h.statement.text }}</p>
-    <div class="statement__sign">
-      <span class="statement__avatar" aria-hidden="true">V</span>
-      <div><strong>{{ h.statement.name }}</strong><span>{{ h.statement.role }}</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec sec--dark" aria-labelledby="code-title">
-  <div class="wrap">
-    <div class="sec__head">
-      <div>
-        <p class="eyebrow eyebrow--dark">{{ h.code.eyebrow }}</p>
-        <h2 id="code-title" class="h2">{{ h.code.title }} <span class="soft">{{ h.code.title_soft }}</span></h2>
-      </div>
-      <p class="lead">{{ h.code.lead }}</p>
-    </div>
-    <div class="code-grid">
-      {%- for c in h.code.items %}
-      <a class="code-card" href="{{ c.href }}" target="_blank" rel="noopener">
-        <span class="code-card__tag">{{ c.tag }}</span>
-        <pre aria-hidden="true">{{ c.code }}</pre>
-        <h3>{{ c.title }}</h3>
-        <p>{{ c.text }}</p>
-        <span class="more">{{ c.link }}</span>
-      </a>
-      {%- endfor %}
-    </div>
-  </div>
-</section>
-
 <section class="sec" aria-labelledby="proc-title">
   <div class="wrap">
     <div class="sec__head">
