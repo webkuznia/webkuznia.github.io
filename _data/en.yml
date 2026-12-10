@@ -62,10 +62,9 @@ home:
     lead: "New sites, redesigns, stores on WooCommerce and OpenCart, bug fixes, payment and CRM integrations. One senior developer writes every line, so nothing gets lost between managers."
     cta2: "See the work"
     facts:
-      - { n: "8 yrs", l: "as a studio" }
-      - { n: "50+", l: "sites launched" }
+      - { n: "100+", l: "sites launched" }
+      - { n: "40+", l: "happy clients" }
       - { n: "4", l: "continents of clients" }
-      - { n: "24 h", l: "to a written estimate" }
   platforms:
     eyebrow: "Platforms we ship on"
     title: "Your platform or ours. We work in both."
@@ -137,7 +136,7 @@ services_page:
     lead: "Six kinds of work, one developer behind all of them. Start with one task or hand over the whole site."
     facts:
       - { n: "30+", l: "kinds of task" }
-      - { n: "24 h", l: "to an estimate" }
+      - { n: "40+", l: "happy clients" }
       - { n: "Same day", l: "for urgent fixes" }
   groups:
     - id: improve
@@ -209,9 +208,9 @@ work_page:
     crumb: "Work"
     eyebrow: "Selected work"
     title: "Fourteen live sites, built from scratch."
-    lead: "A selection of the 50+ sites we have launched. Hover a screen to scroll the real page, click to open it live. Some of our best work is under NDA and not shown here."
+    lead: "A selection of the 100+ sites we have launched. Hover a screen to scroll the real page, click to open it live. Some of our best work is under NDA and not shown here."
     facts:
-      - { n: "50+", l: "sites launched" }
+      - { n: "100+", l: "sites launched" }
       - { n: "14", l: "shown here" }
       - { n: "6", l: "countries" }
   filter_label: "Filter projects"
@@ -290,7 +289,7 @@ pricing_page:
     title: "Starting prices. A fixed estimate for yours."
     lead: "Every project is priced in writing after a short brief. These are the prices most projects start from, so you can plan a budget before you write."
     facts:
-      - { n: "24 h", l: "to an estimate" }
+      - { n: "40+", l: "happy clients" }
       - { n: "50/50", l: "payment split" }
       - { n: "USD · EUR · UAH", l: "invoice currency" }
   from: "from"
@@ -341,7 +340,7 @@ about_page:
     lead: "The studio is led by Volodymyr Briatko, a full-stack developer from Ukraine. He wrote his first HTML template for a client in 2008 and has been shipping sites and stores ever since."
     facts:
       - { n: "2018", l: "studio founded" }
-      - { n: "50+", l: "sites launched" }
+      - { n: "100+", l: "sites launched" }
       - { n: "6 yrs", l: "in e-commerce" }
   story:
     eyebrow: "Why a studio"
