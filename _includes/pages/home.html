@@ -117,24 +117,8 @@
   </div>
 </section>
 
-<section class="sec sec--surface" aria-labelledby="price-title">
-  <div class="wrap">
-    <div class="sec__head">
-      <div>
-        <p class="eyebrow">{{ h.pricing.eyebrow }}</p>
-        <h2 id="price-title" class="h2">{{ h.pricing.title }} <span class="soft">{{ h.pricing.title_soft }}</span></h2>
-      </div>
-      <p class="lead">{{ h.pricing.lead }}</p>
-    </div>
-    {% include plans.html %}
-    <div class="sec__foot">
-      <span class="mono" style="color:var(--muted);font-size:.85rem">USD · EUR · UAH</span>
-      <a class="more" href="{{ L | append: '/pricing/' | relative_url }}">{{ h.pricing.more }}</a>
-    </div>
-  </div>
-</section>
 
-<section class="sec" aria-labelledby="faq-title">
+<section class="sec sec--surface" aria-labelledby="faq-title">
   <div class="wrap faq-layout">
     <div>
       <p class="eyebrow">{{ h.faq.eyebrow }}</p>

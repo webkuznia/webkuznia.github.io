@@ -284,10 +284,6 @@ pricing_page:
     eyebrow: "Pricing"
     title: "Starting prices. A fixed estimate for yours."
     lead: "Every project is priced in writing after a short brief. These are the prices most projects start from, so you can plan a budget before you write."
-    facts:
-      - { n: "40+", l: "happy clients" }
-      - { n: "50/50", l: "payment split" }
-      - { n: "USD · EUR · UAH", l: "invoice currency" }
   from: "from"
   plans:
     - name: "Landing page"
