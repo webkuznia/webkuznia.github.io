@@ -530,8 +530,9 @@ ol { list-style: none; }
 .mosaic-band { padding-bottom: clamp(24px, 4vh, 48px); }
 .mosaic { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); border-radius: var(--r-lg); overflow: hidden; }
 .m { position: relative; display: block; aspect-ratio: 1; overflow: hidden; background: var(--b); }
-.m::before { content: ""; position: absolute; inset: 0; background: var(--f); transition: transform .7s var(--ease); }
-.m:hover::before { transform: rotate(90deg); }
+.m::before { content: ""; position: absolute; inset: 0; background: var(--f); animation: m-spin 10s linear infinite; }
+.m:nth-child(even)::before { animation-direction: reverse; }
+@keyframes m-spin { to { transform: rotate(360deg); } }
 .b-blue { --b: var(--accent); } .b-deep { --b: var(--accent-ink); } .b-soft { --b: var(--accent-soft); } .b-tint { --b: var(--accent-tint); } .b-white { --b: #fff; }
 .f-blue { --f: var(--accent); } .f-deep { --f: var(--accent-ink); } .f-soft { --f: var(--accent-soft); } .f-tint { --f: var(--accent-tint); } .f-white { --f: #fff; }
 .m--c::before { border-radius: 50%; }
@@ -550,4 +551,4 @@ ol { list-style: none; }
 @media (max-width: 720px) { .mosaic { grid-template-columns: repeat(4, minmax(0, 1fr)); } .mosaic .m:nth-child(n+9) { display: none; } }
 .js .mosaic .m { opacity: 0; transform: scale(.92); }
 .is-loaded .mosaic .m { opacity: 1; transform: none; transition: opacity .6s var(--ease), transform .6s var(--ease); transition-delay: calc(var(--i, 0) * 40ms + .5s); }
-@media (prefers-reduced-motion: reduce) { .js .mosaic .m { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .js .mosaic .m { opacity: 1; transform: none; } .m::before { animation: none; } }

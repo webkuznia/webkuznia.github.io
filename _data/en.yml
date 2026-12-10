@@ -55,9 +55,8 @@ close:
 
 home:
   hero:
-    eyebrow: "Web development studio · since 2018"
-    title_a: "Websites and online stores,"
-    title_em: "built by hand"
+    title_a: "Websites and online stores"
+    title_em: "that sell,"
     title_b: "on any platform."
     lead: "New sites, redesigns, online stores, bug fixes, payment system and CRM integrations."
     cta2: "See the work"
