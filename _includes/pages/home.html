@@ -105,7 +105,7 @@
       </div>
       <a class="more" href="{{ L | append: '/process/' | relative_url }}">{{ h.process.more }}</a>
     </div>
-    <ol class="steps">
+    <ol class="steps steps--three">
       {%- for s in h.process.steps %}
       <li class="step">
         <span class="step__n"><span>{{ s.n }}</span><span>{{ s.time }}</span></span>

@@ -106,14 +106,13 @@ home:
     role: "Founder and lead developer"
   process:
     eyebrow: "Process"
-    title: "Four steps,"
+    title: "Three steps,"
     title_soft: "no surprises in between."
     more: "How we work"
     steps:
-      - { n: "01", time: "Day 1", title: "Brief", text: "You send a link or a few lines. We ask the questions that change the price." }
-      - { n: "02", time: "Day 1–2", title: "Estimate", text: "A written scope, price and timeline. Fixed, unless the scope changes." }
-      - { n: "03", time: "Weeks", title: "Build", text: "Work happens on a staging copy. You see progress, not just a deadline." }
-      - { n: "04", time: "Launch", title: "Launch and care", text: "We go live, check tracking and forms, and stay on call." }
+      - { n: "01", time: "Start", title: "Understanding your business", text: "We study your product, customers and competitors so the site solves real business goals. Scope, price and timeline are fixed in writing." }
+      - { n: "02", time: "Weeks", title: "Building the site", text: "Design, development and integrations on a staging copy. You see progress at every stage, not just a deadline." }
+      - { n: "03", time: "Launch", title: "Launch and care", text: "We go live, check tracking and forms, and stay on call." }
   pricing:
     eyebrow: "Pricing"
     title: "Starting prices,"
