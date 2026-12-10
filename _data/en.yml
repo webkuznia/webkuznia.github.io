@@ -10,7 +10,6 @@ ui:
 nav:
   - { ref: services, label: "Services", href: "/services/" }
   - { ref: work, label: "Work", href: "/work/" }
-  - { ref: platforms, label: "Platforms", href: "/platforms/" }
   - { ref: process, label: "Process", href: "/process/" }
   - { ref: pricing, label: "Pricing", href: "/pricing/" }
   - { ref: about, label: "About", href: "/about/" }
@@ -65,8 +64,7 @@ home:
       - { n: "40+", l: "happy clients" }
       - { n: "4", l: "continents of clients" }
   platforms:
-    eyebrow: "Platforms we ship on"
-    title: "Your platform or ours. We work in both."
+    title: "Platforms we work with"
   services:
     eyebrow: "Services"
     title: "Everything a site needs,"

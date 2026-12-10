@@ -37,10 +37,8 @@
   <div class="wrap">
     <div class="sec__head">
       <div>
-        <p class="eyebrow">{{ h.platforms.eyebrow }}</p>
         <h2 id="pf-title" class="h2">{{ h.platforms.title }}</h2>
       </div>
-      <a class="more" href="{{ L | append: '/platforms/' | relative_url }}">{{ t.nav[2].label }}</a>
     </div>
     <ul class="logos">
       {%- assign logos = "wordpress:WordPress,woocommerce:WooCommerce,OC:OpenCart,elementor:Elementor,gutenberg:Gutenberg,framer:Framer,webflow:Webflow,hubspot:HubSpot,figma:Figma,gsap:GSAP,bricks:Bricks,modx:MODX" | split: ',' -%}
@@ -58,7 +56,6 @@
         <p class="eyebrow">{{ h.services.eyebrow }}</p>
         <h2 id="svc-title" class="h2">{{ h.services.title }} <span class="soft">{{ h.services.title_soft }}</span></h2>
       </div>
-      <p class="lead">{{ h.services.lead }}</p>
     </div>
     <div class="svc-grid">
       {%- for s in h.services.items %}

@@ -10,7 +10,6 @@ ui:
 nav:
   - { ref: services, label: "Послуги", href: "/services/" }
   - { ref: work, label: "Роботи", href: "/work/" }
-  - { ref: platforms, label: "Платформи", href: "/platforms/" }
   - { ref: process, label: "Процес", href: "/process/" }
   - { ref: pricing, label: "Ціни", href: "/pricing/" }
   - { ref: about, label: "Про студію", href: "/about/" }
@@ -65,8 +64,7 @@ home:
       - { n: "40+", l: "задоволених клієнтів" }
       - { n: "4", l: "континенти клієнтів" }
   platforms:
-    eyebrow: "Платформи, з якими працюємо"
-    title: "Ваша платформа чи наша. Працюємо з обома."
+    title: "Платформи, з якими працюємо"
   services:
     eyebrow: "Послуги"
     title: "Усе, що потрібно сайту:"
