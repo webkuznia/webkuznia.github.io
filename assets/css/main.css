@@ -591,3 +591,8 @@ ol { list-style: none; }
 .review figcaption .review__project { font: 500 .92rem/1.35 var(--font); color: var(--ink); }
 .review figcaption strong + .review__project { color: var(--muted); font-size: .88rem; }
 .reviews { row-gap: var(--gap); }
+.reviews { display: block; columns: 3 300px; column-gap: var(--gap); }
+.review { break-inside: avoid; margin-bottom: var(--gap); }
+.review figcaption { margin-top: 0; }
+.stars b { margin-left: 8px; font: 600 .8rem/1 var(--mono); color: var(--muted); letter-spacing: 0; }
+@media (max-width: 960px) { .reviews { columns: 1; } }

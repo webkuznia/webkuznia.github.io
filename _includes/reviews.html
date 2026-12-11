@@ -18,7 +18,7 @@
     <div class="reviews">
       {%- for r in site.data.reviews.items %}
       <figure class="review">
-        <span class="stars" aria-label="5/5">★★★★★</span>
+        <span class="stars" aria-label="{{ r.rating | default: '5.0' }}/5">★★★★★{% if r.rating %}<b>{{ r.rating }}</b>{% endif %}</span>
         <blockquote>
           <p lang="{{ r.lang }}">“{{ r.quote }}”</p>
           {%- if page.lang != r.lang and r.tr %}<p class="review__tr">{{ r.tr }}</p>{% endif %}

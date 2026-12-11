@@ -1,5 +1,6 @@
 # Client reviews, quoted word for word from the platform.
 # lang = language of the original quote; tr = translation shown on the other-language site.
+# rating is shown only when it is not 5.0.
 profiles:
   - { name: "Upwork", url: "https://www.upwork.com/freelancers/~012268d39611f10319", rating: "5.0", count: 14 }
   - { name: "Freelancehunt", url: "https://freelancehunt.com/freelancer/volodimir-bryatko.html#reviews", rating: "5.0", count: 6 }
@@ -12,12 +13,12 @@ items:
     project: { en: "Article layout for a website", uk: "Верстка статті на сайті" }
     source: Freelancehunt
     date: { en: "May 2026", uk: "Травень 2026" }
-  - quote: "Smart, fast and trustworthy. Exceptional work - two thumbs way up!"
+  - quote: "Vladimir was very resilient and quick to respond. Also great English communication. The code was just what we were looking for. Very pleasant experience."
     lang: en
-    tr: "Розумний, швидкий і надійний. Виняткова робота — два великі пальці вгору!"
-    project: { en: "Company website update", uk: "Оновлення сайту компанії" }
+    tr: "Володимир був дуже наполегливим і швидко відповідав. Чудове спілкування англійською. Код був саме таким, який ми шукали. Дуже приємний досвід."
+    project: { en: "Scroll-to-anchor JavaScript snippet", uk: "JavaScript-скрипт прокрутки до якоря" }
     source: Upwork
-    date: { en: "March 2025", uk: "Березень 2025" }
+    date: { en: "February 2022", uk: "Лютий 2022" }
   - quote: "Робота виконана швидко і якісно. Видно що Володимир профі в Wordpress Elementor. Дякую і будемо працювати ще"
     lang: uk
     tr: "The work was done quickly and well. You can tell Volodymyr is a pro in WordPress Elementor. Thank you, we'll keep working together."
@@ -25,6 +26,19 @@ items:
     project: { en: "New page on an Elementor Pro site", uk: "Нова сторінка на сайті Elementor Pro" }
     source: Freelancehunt
     date: { en: "December 2026", uk: "Грудень 2026" }
+  - quote: "Smart, fast and trustworthy. Exceptional work - two thumbs way up!"
+    lang: en
+    tr: "Розумний, швидкий і надійний. Виняткова робота — два великі пальці вгору!"
+    project: { en: "Company website update", uk: "Оновлення сайту компанії" }
+    source: Upwork
+    date: { en: "March 2025", uk: "Березень 2025" }
+  - quote: "Enjoyed working with this agency. Went above and beyond to provide great product. looking forward to working together again in the future. Thank you!"
+    lang: en
+    tr: "Було приємно працювати з цією агенцією. Зробили більше, ніж треба, щоб вийшов чудовий продукт. Чекаю на нову співпрацю. Дякую!"
+    project: { en: "Hero text animation for a landing page", uk: "Анімація тексту на першому екрані лендингу" }
+    source: Upwork
+    rating: "4.9"
+    date: { en: "May 2021", uk: "Травень 2021" }
   - quote: "Я дуже задоволена співпрацею з Володимиром. Завдання виконано чітко, в терміни та на вищому рівні!"
     lang: uk
     tr: "I'm very happy working with Volodymyr. The task was done precisely, on time and at the highest level!"
@@ -41,5 +55,30 @@ items:
   - quote: "Super fast and professional. Worked around the clock to complete the animation job!"
     lang: en
     tr: "Дуже швидко й професійно. Працював цілодобово, щоб завершити анімації!"
-    project: { en: "Website animation", uk: "Анімації для сайту" }
+    project: { en: "Urgent JS and GSAP animation", uk: "Термінові анімації на JS і GSAP" }
     source: Upwork
+    date: { en: "March 2023", uk: "Березень 2023" }
+  - quote: "Delivered fast. Good communication. I would work with him again."
+    lang: en
+    tr: "Зробив швидко. Добре спілкування. Працював би з ним знову."
+    project: { en: "WordPress sidebar on mobile", uk: "Бічна панель WordPress на мобільному" }
+    source: Upwork
+    date: { en: "February 2022", uk: "Лютий 2022" }
+  - quote: "Vladimir is great to work with and very skilled"
+    lang: en
+    tr: "З Володимиром чудово працювати, і він дуже вправний."
+    project: { en: "HTML5 banners", uk: "HTML5-банери" }
+    source: Upwork
+    date: { en: "September 2022", uk: "Вересень 2022" }
+  - quote: "great to work with."
+    lang: en
+    tr: "З ним чудово працювати."
+    project: { en: "HTML email messages", uk: "HTML-листи" }
+    source: Upwork
+    date: { en: "January 2023", uk: "Січень 2023" }
+  - quote: "Worked out well!"
+    lang: en
+    tr: "Усе вийшло добре!"
+    project: { en: "PSD to WordPress", uk: "Сайт на WordPress з PSD-макета" }
+    source: Upwork
+    date: { en: "November 2020", uk: "Листопад 2020" }
