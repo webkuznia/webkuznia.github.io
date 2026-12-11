@@ -19,11 +19,9 @@ meta:
   home: { title: "Web development studio for sites and stores", description: "Websites, landing pages and online stores on WordPress, WooCommerce, OpenCart, Framer and more. Redesigns, bug fixes, payment and CRM integrations. Building for the web since 2018." }
   services: { title: "Services", description: "New sites, landing pages, online stores, redesigns, bug fixes, payment and CRM integrations, Google Ads and tracking, AI-built project rescue and ongoing support." }
   work: { title: "Selected work", description: "Live sites built from scratch for agencies, law firms, travel, retail and B2B clients in Australia, the UK, Europe, the US and Ukraine." }
-  platforms: { title: "Platforms", description: "WordPress, WooCommerce, OpenCart, Elementor, Gutenberg, Framer, Webflow, HubSpot and custom code. We pick the platform for the job, not the other way round." }
   process: { title: "How we work", description: "From the first message to launch and support: a written estimate, staging previews, fixed milestones and code you own." }
   pricing: { title: "Pricing", description: "Starting prices for landing pages, corporate sites, online stores, fixes and monthly support. A written estimate within one working day." }
-  about: { title: "About the studio", description: "A small web studio led by full-stack developer Volodymyr Briatko, building sites and stores since 2018 for clients across four continents." }
-  faq: { title: "FAQ", description: "Answers on timelines, prices, platforms, access, payment, hosting and support for website projects." }
+  faq: { title: "FAQ", description: "Answers on timelines, prices, access, payment, hosting and support for website projects." }
   contacts: { title: "Contacts", description: "Message the studio on Telegram or by email. Replies within one working day." }
   privacy: { title: "Privacy", description: "How this site handles your data: no tracking cookies, no analytics, no forms." }
   "404": { title: "Page not found", description: "This page does not exist." }
@@ -54,8 +52,8 @@ close:
 home:
   hero:
     title_a: "Websites and online stores"
-    title_em: "that sell,"
-    title_b: "on any platform."
+    title_em: "that sell."
+    title_b: ""
     lead: "New sites, redesigns, online stores, bug fixes, payment system and CRM integrations."
     cta2: "See the work"
     facts:
@@ -63,7 +61,7 @@ home:
       - { n: "40+", l: "happy clients" }
       - { n: "4", l: "continents of clients" }
   platforms:
-    title: "Platforms we work with"
+    title: "Technologies we work with"
   services:
     eyebrow: "Services"
     title: "Everything a site needs,"
@@ -222,35 +220,6 @@ work_page:
     text: "Several of our largest projects are WooCommerce and OpenCart stores with 1C, CRM and delivery integrations, built under non-disclosure agreements. We can walk you through them on a call."
     cta: "Ask about e-commerce work"
 
-platforms_page:
-  hero:
-    crumb: "Platforms"
-    eyebrow: "Platforms"
-    title: "Any platform. The right one for the job."
-    lead: "We don't sell one tool. A store needs a different engine than a landing page, and a site your team edits daily needs a different setup than one that changes twice a year."
-    facts:
-      - { n: "10+", l: "platforms and builders" }
-      - { n: "10", l: "years on WordPress" }
-      - { n: "6", l: "years in e-commerce" }
-  list:
-    - { icon: wordpress, name: "WordPress", kind: "CMS", text: "Most of our sites. Custom themes, Gutenberg blocks, ACF, custom post types and plugins.", points: ["Custom themes from scratch", "Gutenberg blocks in React", "Custom plugins"] }
-    - { icon: woocommerce, name: "WooCommerce", kind: "E-commerce", text: "Stores on WordPress with custom checkout, payment and delivery, CRM sync and feeds.", points: ["Template overrides", "CRM order sync", "One-click order"] }
-    - { icon: "", glyph: "OC", name: "OpenCart", kind: "E-commerce", text: "Stores on OpenCart 2 and 3: custom modules, 1C sync, Nova Poshta, redesigns.", points: ["Custom modules", "1C and CRM sync", "XML product feeds"] }
-    - { icon: elementor, name: "Elementor Pro", kind: "Page builder", text: "Fast builds your marketing team can edit, with custom widgets and code where needed.", points: ["Theme builder", "Custom widgets", "GSAP and Lottie"] }
-    - { icon: gutenberg, name: "Gutenberg", kind: "Block editor", text: "Native WordPress blocks: lighter than a page builder and just as easy to edit.", points: ["Custom blocks", "Block patterns", "90+ PageSpeed"] }
-    - { icon: framer, name: "Framer", kind: "Site builder", text: "Design-led sites and landing pages with motion, built and published in days.", points: ["Components and CMS", "Animations", "Custom code"] }
-    - { icon: webflow, name: "Webflow", kind: "Site builder", text: "Visual builds with a clean CMS for marketing teams.", points: ["CMS collections", "Interactions", "Migrations"] }
-    - { icon: hubspot, name: "HubSpot", kind: "CMS and CRM", text: "Pages, templates and forms that feed straight into HubSpot CRM.", points: ["Themes and modules", "Forms and workflows", "CRM integration"] }
-    - { icon: "", glyph: "D", name: "Divi, WPBakery, Bricks", kind: "Page builders", text: "We support and extend sites built on any WordPress builder.", points: ["Bug fixes", "Speed work", "Redesign in place"] }
-    - { icon: modx, name: "MODX, Simpla, Diafan", kind: "Older CMS", text: "Legacy sites kept alive, or moved to a modern stack without losing content.", points: ["Support", "PHP updates", "Migrations"] }
-  how:
-    eyebrow: "How we choose"
-    title: "Three questions pick the platform."
-    items:
-      - { title: "Who edits it, and how often?", text: "A daily-updated site needs a CMS your team likes. A landing page that changes twice a year doesn't." }
-      - { title: "Does it sell?", text: "Online payments, stock and delivery point to WooCommerce or OpenCart, depending on catalogue and market." }
-      - { title: "What does it connect to?", text: "CRM, 1C, payment providers and ads decide which platform saves you integration money." }
-
 process_page:
   hero:
     crumb: "Process"
@@ -263,7 +232,7 @@ process_page:
       - { n: "30 days", l: "free fixes after launch" }
   steps:
     - { n: "01", time: "Day 1", title: "First message", text: "Write on Telegram or email. A link and a few lines are enough.", points: ["Reply within one working day", "Call if it helps", "NDA on request"] }
-    - { n: "02", time: "Day 1–2", title: "Estimate", text: "A written scope with a fixed price, timeline and what is not included.", points: ["Fixed price", "Milestones", "Platform advice"] }
+    - { n: "02", time: "Day 1–2", title: "Estimate", text: "A written scope with a fixed price, timeline and what is not included.", points: ["Fixed price", "Milestones", "Advice on what to build it with"] }
     - { n: "03", time: "Week 1", title: "Design", text: "Layouts in Figma for desktop and mobile, or your designer's files.", points: ["Desktop and mobile", "Two rounds of edits", "Approved before build"] }
     - { n: "04", time: "Weeks 2–6", title: "Build", text: "Development on a staging copy you can open at any time.", points: ["Staging link", "Weekly updates", "Git history"] }
     - { n: "05", time: "Launch", title: "Launch", text: "We move the site live and check everything that makes money.", points: ["Forms and payments tested", "GA4 and GTM checked", "Redirects in place"] }
@@ -323,60 +292,23 @@ pricing_page:
       - { title: "Content", text: "Ready texts and photos speed things up. We can write and source them too." }
       - { title: "Deadline", text: "Rush work is possible when it doesn't push other clients' launches." }
 
-about_page:
-  hero:
-    crumb: "About"
-    eyebrow: "About the studio"
-    title: "A small studio with a long history."
-    lead: "The studio is led by Volodymyr Briatko, a full-stack developer from Ukraine. He wrote his first HTML template for a client in 2008 and has been shipping sites and stores ever since."
-    facts:
-      - { n: "2018", l: "studio founded" }
-      - { n: "100+", l: "sites launched" }
-      - { n: "6 yrs", l: "in e-commerce" }
-  story:
-    eyebrow: "Why a studio"
-    title: "Senior work without agency overhead."
-    p1: "Agencies are built around managers. That's fine for a rebrand of a bank, but expensive and slow for a store that needs a new checkout by Friday."
-    p2: "Here you talk to the developer. The same person scopes the work, writes the code, tests it and answers your message when something goes wrong a year later. For design, copy or ads at scale, trusted specialists join the project."
-  timeline:
-    eyebrow: "Path"
-    title: "Eighteen years, one craft."
-    items:
-      - { years: "2008–2011", title: "HTML coder", text: "Designs turned into HTML templates by hand, before frameworks did it for you." }
-      - { years: "2011–2015", title: "Web developer", text: "Full sites on CMS platforms, custom PHP modules and email newsletters that worked in every client." }
-      - { years: "2015–2019", title: "Full-stack developer", text: "Online stores: PHP modules, new database tables, API integrations, exports to social networks." }
-      - { years: "2019–now", title: "Studio and freelance", text: "Sites and stores for clients in Australia, the UK, Europe, the US and Ukraine." }
-      - { years: "2021–now", title: "WordPress lead", text: "Custom themes, Gutenberg blocks, plugins, HubSpot, Framer and Webflow builds for agency clients." }
-      - { years: "2025–now", title: "E-commerce engineering", text: "CRM and 1C integrations, XML feeds and GA4 tracking for WooCommerce and OpenCart stores." }
-  values:
-    eyebrow: "How we think"
-    title: "Four rules we don't break."
-    items:
-      - { title: "The price is the price.", text: "A fixed estimate in writing. If the scope grows, you hear it before the invoice." }
-      - { title: "You own everything.", text: "Code, domain, hosting and accounts are yours from day one." }
-      - { title: "Fast is a feature.", text: "Every site is checked on a phone and in PageSpeed before it ships." }
-      - { title: "We pick up the phone.", text: "Clients from 2019 still write when something breaks. We answer." }
-  stack:
-    eyebrow: "Stack"
-    title: "Tools we use every week."
-
 faq_page:
   hero:
     crumb: "FAQ"
     eyebrow: "FAQ"
     title: "Answers before you ask."
-    lead: "Timelines, prices, platforms, access and support. If your question isn't here, write on Telegram and you'll get an answer the same day."
+    lead: "Timelines, prices, access and support. If your question isn't here, write on Telegram and you'll get an answer the same day."
 
 faq:
   - { q: "How fast can you start?", a: "Small fixes usually start the same or next working day. New sites start within one to two weeks, depending on the queue. You get the exact date with the estimate." }
   - { q: "How long does a website take?", a: "A landing page takes one to two weeks, a corporate site three to five, an online store five to ten. Most of the variation comes from content and feedback rounds." }
-  - { q: "Do you work with sites someone else built?", a: "Yes, it's a large part of our work. We take over sites on any platform, review the code, and tell you honestly what is worth fixing and what is worth rebuilding." }
-  - { q: "Which platform should I choose?", a: "It depends on who edits the site, whether it sells, and what it connects to. Tell us about the business and we'll recommend one, with the reasons." }
+  - { q: "Do you work with sites someone else built?", a: "Yes, it's a large part of our work. We take over any existing site, review the code, and tell you honestly what is worth fixing and what is worth rebuilding." }
+  - { q: "What should my site be built with?", a: "It depends on who edits the site, whether it sells, and what it connects to. Tell us about the business and we'll recommend the best option, with the reasons." }
   - { q: "How do payments work?", a: "Usually 50% before work starts and 50% at launch. Large projects are split into milestones. We invoice in USD, EUR or UAH." }
   - { q: "Do I own the site and the code?", a: "Yes. Admin access, hosting, domain and code are in your name. We never hold a site hostage." }
   - { q: "Do you design, or only develop?", a: "Both. We design in Figma or build from your designer's files, pixel for pixel." }
   - { q: "Can you fix a site built with AI tools?", a: "Yes. We review code written with Claude, Cursor, Lovable or similar, close security holes, fix the build and get it live on proper hosting." }
-  - { q: "Do you help with hosting and domains?", a: "Yes. We recommend hosting for your platform and traffic, set it up in your name and move existing sites without downtime." }
+  - { q: "Do you help with hosting and domains?", a: "Yes. We recommend hosting for your site and traffic, set it up in your name and move existing sites without downtime." }
   - { q: "What happens after launch?", a: "Thirty days of free fixes for anything we built. After that, monthly care or hourly work, whichever suits you." }
   - { q: "Do you sign an NDA?", a: "Yes, before you share anything confidential. Several of our store projects are under NDA." }
   - { q: "Which languages do you work in?", a: "Ukrainian and English. Sites can be built in any language, with translation handled by you or a translator we trust." }
