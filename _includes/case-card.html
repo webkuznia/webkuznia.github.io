@@ -17,7 +17,9 @@
         <span class="case__arrow" aria-hidden="true">↗</span>
       </div>
       <p class="case__sector">{{ c.sector[page.lang] }}</p>
+      {%- if c.result %}<p class="case__result">{{ c.result[page.lang] }}</p>{% endif %}
       <p class="case__desc">{{ c.desc[page.lang] }}</p>
+      {%- if c.role %}<p class="case__role">{% if c.role == 'full' %}{{ site.data[page.lang].ui.role_full }}{% else %}{{ site.data[page.lang].ui.role_dev }}{% endif %}</p>{% endif %}
       <ul class="chips" aria-label="Stack">
         {%- for s in c.stack %}<li>{{ s }}</li>{%- endfor %}
       </ul>

@@ -10,3 +10,17 @@
   </article>
   {%- endfor %}
 </div>
+{%- if pp.small %}
+<div class="plans plans--two">
+  {%- for p in pp.small %}
+  <article class="plan plan--wide">
+    <div>
+      <h3 class="plan__name">{{ p.name }}</h3>
+      <p class="plan__price" data-assumed><small>{{ pp.from }}</small>{{ p.price }}</p>
+      <p class="plan__note">{{ p.note }}</p>
+    </div>
+    <a class="btn btn--ghost" href="{{ L | append: '/contacts/' | relative_url }}">{{ p.cta }}</a>
+  </article>
+  {%- endfor %}
+</div>
+{%- endif %}

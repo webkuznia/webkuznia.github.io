@@ -15,7 +15,7 @@
       </div>
       <div class="items">
         {%- for it in g.items %}
-        <div class="item"><h3>{{ it.title }}</h3><p>{{ it.text }}</p></div>
+        <div class="item"><h3>{{ it.title }}</h3><p>{{ it.text }}</p>{% if it.price %}<p class="item__price">{{ it.price }}</p>{% endif %}</div>
         {%- endfor %}
       </div>
     </div>

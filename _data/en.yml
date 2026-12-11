@@ -6,6 +6,8 @@ ui:
   lang_label: "Language"
   cta: "Discuss a project"
   cta_telegram: "Message on Telegram"
+  role_full: "Design and development"
+  role_dev: "Development from the client’s design"
 
 nav:
   - { ref: services, label: "Services", href: "/services/" }
@@ -64,23 +66,14 @@ home:
     title: "Technologies we work with"
   services:
     eyebrow: "Services"
-    title: "Everything a site needs,"
-    title_soft: "from the first sketch to the hundredth fix."
-    lead: "Twelve kinds of work we do every month. Pick one, or hand over the whole site."
+    title: "What clients"
+    title_soft: "come to us for most."
     more: "All services"
     items:
-      - { title: "Corporate websites", text: "Multi-page sites for companies and firms, with a CMS your team can edit.", anchor: "#build", icons: [wordpress] }
-      - { title: "Landing pages", text: "One page, one offer, built to convert paid traffic into leads.", anchor: "#build", icons: [framer] }
-      - { title: "Online stores", text: "WooCommerce and OpenCart stores with payments, delivery and feeds.", anchor: "#stores", icons: [woocommerce] }
-      - { title: "Design and redesign", text: "A new look in Figma, then built exactly as drawn.", anchor: "#build", icons: [figma] }
-      - { title: "Bug fixing", text: "Broken layout, checkout, forms or a white screen. Found and fixed, often the same day.", anchor: "#improve", icons: [] }
-      - { title: "Site improvements", text: "New sections, filters, calculators and features on the site you already have.", anchor: "#improve", icons: [php] }
-      - { title: "Payment integrations", text: "Stripe, PayPal, Apple Pay, Google Pay, LiqPay, Monobank, WayForPay.", anchor: "#connect", icons: [stripe, paypal] }
-      - { title: "CRM and delivery", text: "Orders and leads synced to HubSpot or your CRM, 1C, Nova Poshta.", anchor: "#connect", icons: [hubspot] }
-      - { title: "Google Ads launch", text: "Campaigns set up with GA4 and Tag Manager tracking every sale.", anchor: "#grow", icons: [googleads, googletagmanager] }
-      - { title: "Speed and PageSpeed", text: "Heavy pages made light: images, scripts, caching and Core Web Vitals.", anchor: "#improve", icons: [lighthouse] }
-      - { title: "Vibe-coding rescue", text: "An AI-built prototype turned into a site that is safe to launch.", anchor: "#ai", icons: [claude, cursor] }
-      - { title: "Support and care", text: "Updates, backups and a developer on call for a fixed monthly fee.", anchor: "#care", icons: [] }
+      - { title: "Same-day bug fixes", text: "A broken cart, a form that won't send or a white screen. We find the cause and fix it, often the same day.", anchor: "#improve", icons: [], price: "from $25" }
+      - { title: "Speed and PageSpeed", text: "A slow site loses customers and ad budget. We speed it up and show your Google PageSpeed scores before and after.", anchor: "#improve", icons: [lighthouse] }
+      - { title: "Online stores", text: "WooCommerce and OpenCart stores with payments, delivery, ad feeds and orders flowing into your CRM.", anchor: "#stores", icons: [woocommerce], price: "from $1,000" }
+      - { title: "Support for a fixed fee", text: "Updates, backups, checks and a developer on call every month for a fixed fee, with no surprise invoices.", anchor: "#care", icons: [] }
   work:
     eyebrow: "Selected work"
     title: "Live sites we built,"
@@ -101,6 +94,13 @@ home:
     highlight: "code|breaks"
     name: "Volodymyr Briatko"
     role: "Founder and lead developer"
+  reviews:
+    eyebrow: "Reviews"
+    title: "What clients say"
+    title_soft: "about working with us."
+    rating: "rating"
+    ratings: "ratings"
+    all: "All reviews on"
   process:
     eyebrow: "Process"
     title: "Three steps,"
@@ -137,8 +137,8 @@ services_page:
       text: "The site already exists. It needs to work, load faster or do one more thing."
       icons: [php, javascript, lighthouse]
       items:
-        - { title: "Bug fixing", text: "White screens, broken checkout, failed forms, layout that falls apart on a phone." }
-        - { title: "New features", text: "Calculators, filters, booking forms, member areas, custom post types." }
+        - { price: "from $25", title: "Bug fixing", text: "White screens, broken checkout, failed forms, layout that falls apart on a phone." }
+        - { price: "from $120", title: "New features", text: "Calculators, filters, booking forms, member areas, custom post types." }
         - { title: "Speed", text: "PageSpeed 90+ is reachable on most sites: images, scripts, caching, fonts." }
         - { title: "Updates and migrations", text: "PHP, WordPress and plugin updates without downtime. Moves to new hosting." }
     - id: build
@@ -149,7 +149,7 @@ services_page:
         - { title: "Corporate websites", text: "Multi-page sites with services, team, cases and a blog. Your team edits everything." }
         - { title: "Landing pages", text: "One offer, one action. Built for ad traffic, fast on a phone." }
         - { title: "Design in Figma", text: "Layouts for desktop and mobile before a line of code, so you approve the look first." }
-        - { title: "Redesign", text: "A new face on an old site, keeping URLs, content and search positions." }
+        - { price: "from $120", title: "Redesign", text: "A new face on an old site, keeping URLs, content and search positions." }
         - { title: "Custom themes", text: "WordPress themes from scratch with Gutenberg blocks, no page-builder weight." }
         - { title: "Animation", text: "GSAP and Lottie motion that loads fast and stays out of the way." }
     - id: stores
@@ -271,18 +271,14 @@ pricing_page:
       points: ["Catalogue and filters", "Payments and delivery", "CRM and feeds", "GA4 e-commerce", "5–10 weeks"]
       cta: "Order an online store"
   small:
-    - name: "Bug fix"
-      price: "$40"
-      note: "Most single fixes. Exact price before we start."
-    - name: "Hourly work"
-      price: "$35/h"
-      note: "Improvements and features, logged hour by hour."
-    - name: "Monthly care"
-      price: "$150/mo"
-      note: "Updates, backups, checks and 3 hours of edits."
-    - name: "Google Ads launch"
-      price: "$300"
-      note: "Campaign setup and conversion tracking. Ad budget separate."
+    - name: "Improving or redesigning your current site"
+      price: "$120"
+      note: "New sections and features, a refreshed look without a rebuild. URLs and search rankings are kept."
+      cta: "Discuss an improvement"
+    - name: "Fixing errors on your site"
+      price: "$25"
+      note: "Broken layout, cart, forms or a white screen. Often fixed the same day."
+      cta: "Fix my site"
   factors:
     eyebrow: "What changes the price"
     title: "Four things move the number."

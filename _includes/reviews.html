@@ -1,0 +1,31 @@
+{%- assign rv = t.home.reviews -%}
+<section class="sec" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="eyebrow">{{ rv.eyebrow }}</p>
+        <h2 id="rev-title" class="h2">{{ rv.title }} <span class="soft">{{ rv.title_soft }}</span></h2>
+      </div>
+      <div class="rev-profiles">
+        {%- for pr in site.data.reviews.profiles %}
+        <a class="rev-profile" href="{{ pr.url }}" target="_blank" rel="noopener">
+          <span class="rev-profile__score">{{ pr.rating }}<span class="stars" aria-hidden="true">★★★★★</span></span>
+          <span class="rev-profile__meta">{{ pr.name }} · {{ pr.count }} {{ rv.ratings }} ↗</span>
+        </a>
+        {%- endfor %}
+      </div>
+    </div>
+    <div class="reviews">
+      {%- for r in site.data.reviews.items %}
+      <figure class="review">
+        <span class="stars" aria-label="5/5">★★★★★</span>
+        <blockquote>
+          <p lang="en">“{{ r.quote }}”</p>
+          {%- if page.lang == 'uk' and r.tr %}<p class="review__tr">{{ r.tr }}</p>{% endif %}
+        </blockquote>
+        <figcaption><strong>{{ r.project[page.lang] }}</strong><span>{{ r.source }}{% if r.date %} · {{ r.date[page.lang] }}{% endif %}</span></figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

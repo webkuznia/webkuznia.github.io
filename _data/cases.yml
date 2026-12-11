@@ -1,6 +1,8 @@
 # Case studies. img = first screen (assets/work/<id>.webp), long = full-page scroll on hover.
 # tags drive the filter on /work/: wordpress, elementor, custom, framer, ecommerce, animation
 # featured: true -> shown on the home page (in this order).
+# role: full = design and development, dev = development from the client's design.
+# result: what the site gives the client (shown with a check mark).
 
 - id: vidicorp
   name: Vidi Corp
@@ -11,9 +13,11 @@
   stack: [WordPress, Custom theme, GSAP]
   tags: [wordpress, custom, animation]
   sector: { en: "BI consultancy · UK", uk: "BI-консалтинг · Велика Британія" }
+  role: dev
+  result: { en: "90+ Google PageSpeed on a content-heavy site", uk: "90+ балів Google PageSpeed на сайті з великою кількістю контенту" }
   desc:
-    en: "Custom theme for a Power BI and automation consultancy. GSAP motion, Gutenberg blocks and a 90+ Google PageSpeed score on a content-heavy site."
-    uk: "Власна тема для консалтингу з Power BI та автоматизації. Анімації GSAP, блоки Gutenberg і 90+ балів Google PageSpeed на сайті з великою кількістю контенту."
+    en: "Custom theme for a Power BI and automation consultancy. GSAP motion and Gutenberg blocks the team edits on its own."
+    uk: "Власна тема для консалтингу з Power BI та автоматизації. Анімації GSAP і блоки Gutenberg, які команда редагує сама."
 
 - id: madeforperu
   name: Made for Peru
@@ -24,6 +28,8 @@
   stack: [WordPress, Custom theme]
   tags: [wordpress, custom]
   sector: { en: "Luxury travel · Peru", uk: "Люкс-туризм · Перу" }
+  role: dev
+  result: { en: "The team adds and edits journeys without a developer", uk: "Команда сама додає й редагує тури без розробника" }
   desc:
     en: "Editorial site for private wellness journeys: serif type, wide landscapes and a journey catalogue the team edits without a developer."
     uk: "Редакційний сайт для приватних wellness-подорожей: антиква, широкі пейзажі й каталог турів, який команда редагує без розробника."
@@ -37,6 +43,8 @@
   stack: [WordPress, Elementor Pro, Custom plugin]
   tags: [wordpress, elementor, custom]
   sector: { en: "Campaign agency · Netherlands", uk: "Рекламна агенція · Нідерланди" }
+  role: dev
+  result: { en: "Hundreds of campaigns found by format in seconds, with no page reloads", uk: "Сотні кампаній знаходяться за форматом за секунди, без перезавантаження сторінки" }
   desc:
     en: "Agency site plus a custom projects plugin: a filterable gallery of hundreds of campaigns by format, loaded with Ajax."
     uk: "Сайт агенції та власний плагін проєктів: галерея сотень кампаній з фільтрами за форматом, підвантаження через Ajax."
@@ -50,6 +58,8 @@
   stack: [Framer]
   tags: [framer]
   sector: { en: "Branded products · UK", uk: "Брендована продукція · Велика Британія" }
+  role: dev
+  result: { en: "Quote requests land straight with the sales team", uk: "Запити ціни надходять одразу у відділ продажів" }
   desc:
     en: "Loud, red Framer site for branded fortune cookies, with a client logo wall and a quote request that goes straight to sales."
     uk: "Яскравий червоний сайт на Framer для брендованого печива з передбаченнями: стіна логотипів клієнтів і запит ціни, що одразу йде в продажі."
@@ -63,6 +73,8 @@
   stack: [WordPress, Custom theme]
   tags: [wordpress, custom]
   sector: { en: "Law practice · Ukraine", uk: "Адвокатська практика · Україна" }
+  role: full
+  result: { en: "A consultation request is one tap away on every screen", uk: "Запис на консультацію доступний з кожного екрана сайту" }
   desc:
     en: "Black-and-gold personal brand site for a Ukrainian attorney: practice areas, cases and a consultation request on every screen."
     uk: "Персональний сайт адвокатки в чорному із золотом: напрями практики, кейси та запис на консультацію на кожному екрані."
@@ -75,6 +87,8 @@
   stack: [WordPress, Elementor Pro, GSAP, Lottie]
   tags: [wordpress, elementor, animation]
   sector: { en: "B2B event advertising", uk: "Реклама B2B-подій" }
+  role: dev
+  result: { en: "The team edits pages in Elementor without breaking the animations", uk: "Команда сама редагує сторінки в Elementor, анімації не ламаються" }
   desc:
     en: "Elementor Pro site for a B2B events ad agency, with GSAP and Lottie animations through the offer."
     uk: "Сайт на Elementor Pro для агенції реклами B2B-подій, з анімаціями GSAP і Lottie по всій пропозиції."
@@ -87,6 +101,8 @@
   stack: [WordPress, Gutenberg]
   tags: [wordpress, custom]
   sector: { en: "Home builder", uk: "Будівельна компанія" }
+  role: dev
+  result: { en: "The team builds new pages from ready-made blocks on its own", uk: "Команда сама збирає нові сторінки з готових блоків" }
   desc:
     en: "Warm, photo-led site for a home builder, built entirely from Gutenberg blocks so the team edits pages without a developer."
     uk: "Теплий сайт на фотографіях для будівельної компанії, повністю з блоків Gutenberg — команда редагує сторінки без розробника."
@@ -100,6 +116,8 @@
   stack: [WordPress, Elementor Pro]
   tags: [wordpress, elementor]
   sector: { en: "Private estate · Australia", uk: "Приватна садиба · Австралія" }
+  role: dev
+  result: { en: "Booking starts right on the first screen", uk: "Бронювання починається вже на першому екрані" }
   desc:
     en: "Stays, weddings and events for a Hunter Valley estate, with a date search for bookings right in the first screen."
     uk: "Проживання, весілля та події для садиби в Гантер-Веллі, з пошуком дат для бронювання прямо на першому екрані."
@@ -112,6 +130,8 @@
   stack: [WordPress, Elementor Pro]
   tags: [wordpress, elementor]
   sector: { en: "Key-art agency", uk: "Креативна агенція" }
+  role: dev
+  result: { en: "The agency’s level shows on the first screen: a poster wall and a showreel", uk: "Рівень агенції видно з першого екрана: стіна постерів і шоурил" }
   desc:
     en: "Portfolio for a key-art agency behind film and streaming posters: a dense poster wall and a showreel up front."
     uk: "Портфоліо агенції, що робить постери для кіно та стримінгів: щільна стіна постерів і шоурил на першому екрані."
@@ -124,6 +144,8 @@
   stack: [WordPress, Divi]
   tags: [wordpress]
   sector: { en: "Pool builder · California", uk: "Будівництво басейнів · Каліфорнія" }
+  role: dev
+  result: { en: "Visitors see projects and financing, then request a quote on the spot", uk: "Відвідувач бачить проєкти, умови фінансування й одразу залишає запит кошторису" }
   desc:
     en: "Divi site for a California pool and backyard builder: project gallery, financing and a quote request."
     uk: "Сайт на Divi для будівельника басейнів у Каліфорнії: галерея проєктів, фінансування та запит кошторису."
@@ -136,6 +158,8 @@
   stack: [Custom code, JavaScript]
   tags: [custom]
   sector: { en: "Currency exchange · Thailand", uk: "Обмін валют · Таїланд" }
+  role: dev
+  result: { en: "Customers work out the amount and message the office in one tap", uk: "Клієнт рахує суму й пише обміннику в месенджер в один дотик" }
   desc:
     en: "Exchange office site with a live rate calculator, a rates table and a one-tap handoff to WhatsApp or Telegram."
     uk: "Сайт обмінника з калькулятором курсу, таблицею курсів і переходом у WhatsApp чи Telegram в один дотик."
@@ -148,6 +172,8 @@
   stack: [WordPress, Elementor Pro]
   tags: [wordpress, elementor]
   sector: { en: "Disability housing · Australia", uk: "Житло для людей з інвалідністю · Австралія" }
+  role: dev
+  result: { en: "The right home is a few filters away", uk: "Потрібний будинок знаходиться за кількома фільтрами" }
   desc:
     en: "Bright, accessible site for a specialist disability housing provider, with a catalogue of homes filtered by region, living arrangement, design category and availability."
     uk: "Яскравий доступний сайт провайдера спеціалізованого житла для людей з інвалідністю: каталог будинків з фільтрами за регіоном, форматом проживання, категорією й наявністю."
@@ -160,6 +186,8 @@
   stack: [WordPress, Elementor Pro]
   tags: [wordpress, elementor]
   sector: { en: "Project management · Australia", uk: "Управління проєктами · Австралія" }
+  role: dev
+  result: { en: "The team updates pages and projects in Elementor on its own", uk: "Команда сама оновлює сторінки й проєкти в Elementor" }
   desc:
     en: "Dark, photo-led site for an infrastructure project management firm: services, sectors and a slider of featured projects."
     uk: "Темний сайт на фотографіях для компанії з управління інфраструктурними проєктами: послуги, галузі та слайдер ключових проєктів."
@@ -172,6 +200,8 @@
   stack: [WordPress, Elementor Pro]
   tags: [wordpress, elementor]
   sector: { en: "Medical diagnostics", uk: "Медична діагностика" }
+  role: dev
+  result: { en: "Complex science that non-scientists can read", uk: "Складну науку легко читати не лише вченим" }
   desc:
     en: "Science-heavy site for a diagnostics company: product pages, research quotes and complex process diagrams kept readable."
     uk: "Науковий сайт компанії з медичної діагностики: сторінки продуктів, цитати дослідників і складні схеми процесів, які легко читати."

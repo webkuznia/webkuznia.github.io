@@ -1,0 +1,19 @@
+# Client reviews, quoted word for word from the platform. tr = Ukrainian translation shown on the Ukrainian site.
+profiles:
+  - { name: "Upwork", url: "https://www.upwork.com/freelancers/~012268d39611f10319", rating: "5.0", count: 14 }
+
+items:
+  - quote: "Smart, fast and trustworthy. Exceptional work - two thumbs way up!"
+    tr: "Розумний, швидкий і надійний. Виняткова робота — два великі пальці вгору!"
+    project: { en: "Company website update", uk: "Оновлення сайту компанії" }
+    source: Upwork
+    date: { en: "March 2025", uk: "Березень 2025" }
+  - quote: "Vlad is top-notch. Experienced, responsive and hard-working. I highly reccomend!"
+    tr: "Влад — найвищого рівня. Досвідчений, завжди на зв'язку й працьовитий. Дуже рекомендую!"
+    project: { en: "New website programming and testing", uk: "Розробка й тестування нового сайту" }
+    source: Upwork
+    date: { en: "July 2024", uk: "Липень 2024" }
+  - quote: "Super fast and professional. Worked around the clock to complete the animation job!"
+    tr: "Дуже швидко й професійно. Працював цілодобово, щоб завершити анімації!"
+    project: { en: "Website animation", uk: "Анімації для сайту" }
+    source: Upwork
