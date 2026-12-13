@@ -530,11 +530,25 @@ ol { list-style: none; }
 
 /* ---------- geometric mosaic (Clean Light) ---------- */
 .mosaic-band { padding-bottom: clamp(24px, 4vh, 48px); }
-.mosaic { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); border-radius: var(--r-lg); overflow: hidden; }
+.mosaic { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); border-radius: var(--r-lg); overflow: hidden; }
 .m { position: relative; display: block; aspect-ratio: 1; overflow: hidden; background: var(--b); }
-.m::before { content: ""; position: absolute; inset: 0; background: var(--f); animation: m-spin 10s linear infinite; }
-.m:nth-child(even)::before { animation-direction: reverse; }
-@keyframes m-spin { to { transform: rotate(360deg); } }
+.m::before { content: ""; position: absolute; inset: 0; background: var(--f); }
+/* only a few tiles move: three morph between shapes, two turn, one drifts */
+.m--morph::before { animation: m-morph 14s ease-in-out infinite; }
+.m--morph-2::before { animation-delay: -4.5s; }
+.m--morph-3::before { animation-delay: -9s; }
+.m--turn::before { animation: m-turn 16s ease-in-out infinite; }
+.m--turn-2::before { animation-delay: -8s; animation-direction: reverse; }
+.m--drift::before { animation: m-drift 9s ease-in-out infinite alternate; }
+@keyframes m-morph {
+  0%, 16%   { border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%; }
+  25%, 41%  { border-radius: 100% 0 100% 0 / 100% 0 100% 0; }
+  50%, 66%  { border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
+  75%, 91%  { border-radius: 100% 0 0 0 / 100% 0 0 0; }
+  100%      { border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%; }
+}
+@keyframes m-turn { 0%, 20% { transform: rotate(0); } 50%, 70% { transform: rotate(180deg); } 100% { transform: rotate(360deg); } }
+@keyframes m-drift { from { transform: translate(-14%, 0); } to { transform: translate(14%, 0); } }
 .b-blue { --b: var(--accent); } .b-deep { --b: var(--accent-ink); } .b-soft { --b: var(--accent-soft); } .b-tint { --b: var(--accent-tint); } .b-white { --b: #fff; }
 .f-blue { --f: var(--accent); } .f-deep { --f: var(--accent-ink); } .f-soft { --f: var(--accent-soft); } .f-tint { --f: var(--accent-tint); } .f-white { --f: #fff; }
 .m--c::before { border-radius: 50%; }
@@ -553,7 +567,13 @@ ol { list-style: none; }
 @media (max-width: 720px) { .mosaic { grid-template-columns: repeat(4, minmax(0, 1fr)); } .mosaic .m:nth-child(n+9) { display: none; } }
 .js .mosaic .m { opacity: 0; transform: scale(.92); }
 .is-loaded .mosaic .m { opacity: 1; transform: none; transition: opacity .6s var(--ease), transform .6s var(--ease); transition-delay: calc(var(--i, 0) * 40ms + .5s); }
-@media (prefers-reduced-motion: reduce) { .js .mosaic .m { opacity: 1; transform: none; } .m::before { animation: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .js .mosaic .m { opacity: 1; transform: none; }
+  /* the mosaic stays animated even when the phone asks for less motion: it is slow and small */
+  .m--morph::before { animation-duration: 14s !important; }
+  .m--turn::before { animation-duration: 16s !important; }
+  .m--drift::before { animation-duration: 9s !important; }
+}
 
 /* ---------- pricing extras, service prices ---------- */
 .plans--two { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--gap); }
