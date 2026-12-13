@@ -4,3 +4,4 @@ _dev/node_modules/
 _dev/_site/
 .taste-skill/
 .claude/
+_dev/*.jpg

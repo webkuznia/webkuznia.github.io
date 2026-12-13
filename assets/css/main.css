@@ -534,11 +534,8 @@ ol { list-style: none; }
 .m { position: relative; display: block; aspect-ratio: 1; overflow: hidden; background: var(--b); }
 .m::before { content: ""; position: absolute; inset: 0; background: var(--f); }
 /* only a few tiles move: three morph between shapes, two turn, one drifts */
-.m--morph::before { animation: m-morph 14s ease-in-out infinite; }
-.m--morph-2::before { animation-delay: -4.5s; }
-.m--morph-3::before { animation-delay: -9s; }
-.m--turn::before { animation: m-turn 16s ease-in-out infinite; }
-.m--turn-2::before { animation-delay: -8s; animation-direction: reverse; }
+.m--morph::before { animation: m-morph 14s ease-in-out var(--dl, 0s) infinite; }
+.m--turn::before { animation: m-turn var(--spd, 40s) linear infinite var(--dir, normal); }
 .m--drift::before { animation: m-drift 9s ease-in-out infinite alternate; }
 @keyframes m-morph {
   0%, 16%   { border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%; }
@@ -547,7 +544,7 @@ ol { list-style: none; }
   75%, 91%  { border-radius: 100% 0 0 0 / 100% 0 0 0; }
   100%      { border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%; }
 }
-@keyframes m-turn { 0%, 20% { transform: rotate(0); } 50%, 70% { transform: rotate(180deg); } 100% { transform: rotate(360deg); } }
+@keyframes m-turn { to { transform: rotate(360deg); } }
 @keyframes m-drift { from { transform: translate(-14%, 0); } to { transform: translate(14%, 0); } }
 .b-blue { --b: var(--accent); } .b-deep { --b: var(--accent-ink); } .b-soft { --b: var(--accent-soft); } .b-tint { --b: var(--accent-tint); } .b-white { --b: #fff; }
 .f-blue { --f: var(--accent); } .f-deep { --f: var(--accent-ink); } .f-soft { --f: var(--accent-soft); } .f-tint { --f: var(--accent-tint); } .f-white { --f: #fff; }
@@ -571,7 +568,7 @@ ol { list-style: none; }
   .js .mosaic .m { opacity: 1; transform: none; }
   /* the mosaic stays animated even when the phone asks for less motion: it is slow and small */
   .m--morph::before { animation-duration: 14s !important; }
-  .m--turn::before { animation-duration: 16s !important; }
+  .m--turn::before { animation-duration: var(--spd, 40s) !important; }
   .m--drift::before { animation-duration: 9s !important; }
 }
 
