@@ -10,10 +10,11 @@
   "description": {{ t.meta.home.description | jsonify }},
   "foundingDate": "{{ site.since }}",
   "email": "mailto:{{ site.contact.email }}",
+  "telephone": "+{{ site.contact.whatsapp }}",
   "founder": { "@type": "Person", "name": {% if page.lang == 'en' %}"Volodymyr Briatko"{% else %}"Володимир Брятко"{% endif %} },
   "address": { "@type": "PostalAddress", "addressCountry": "UA" },
   "areaServed": ["UA", "EU", "GB", "US", "AU"],
-  "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "email": "{{ site.contact.email }}", "url": "https://t.me/{{ site.contact.telegram }}", "availableLanguage": ["Ukrainian", "English"] },
-  "sameAs": ["{{ site.contact.github }}", "https://t.me/{{ site.contact.telegram }}", "https://github.com/webkuznia"]
+  "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "email": "{{ site.contact.email }}", "telephone": "+{{ site.contact.whatsapp }}", "url": "https://t.me/{{ site.contact.telegram }}", "availableLanguage": ["Ukrainian", "English"] },
+  "sameAs": ["{{ site.contact.github }}", "https://t.me/{{ site.contact.telegram }}", "https://wa.me/{{ site.contact.whatsapp }}", "https://github.com/webkuznia"]
 }
 </script>

@@ -11,6 +11,11 @@
         <div><span>{{ cp.tg_label }}</span><strong>@{{ site.contact.telegram }}</strong><span>{{ cp.tg_note }}</span></div>
         <span class="channel__arrow" aria-hidden="true">↗</span>
       </a>
+      <a class="channel" href="https://wa.me/{{ site.contact.whatsapp }}" target="_blank" rel="noopener">
+        <img src="{{ '/assets/icons/whatsapp.svg' | relative_url }}" alt="" width="36" height="36">
+        <div><span>{{ cp.wa_label }}</span><strong>{{ site.contact.phone }}</strong><span>{{ cp.wa_note }}</span></div>
+        <span class="channel__arrow" aria-hidden="true">↗</span>
+      </a>
       <a class="channel" href="mailto:{{ site.contact.email }}">
         <img src="{{ '/assets/icons/gmail.svg' | relative_url }}" alt="" width="36" height="36">
         <div><span>{{ cp.mail_label }}</span><strong>{{ site.contact.email }}</strong><span>{{ cp.mail_note }}</span></div>

@@ -23,7 +23,7 @@
 
 <div class="mosaic-band"><div class="wrap">{% include mosaic.html %}</div></div>
 
-<section class="sec" aria-labelledby="svc-title">
+<section class="sec sec--after-mosaic" aria-labelledby="svc-title">
   <div class="wrap">
     <div class="sec__head">
       <div>
@@ -50,22 +50,6 @@
   </div>
 </section>
 
-<section class="sec sec--tight" aria-labelledby="pf-title">
-  <div class="wrap">
-    <div class="sec__head">
-      <div>
-        <h2 id="pf-title" class="h2">{{ h.platforms.title }}</h2>
-      </div>
-    </div>
-    <ul class="logos">
-      {%- assign logos = "wordpress:WordPress,woocommerce:WooCommerce,OC:OpenCart,elementor:Elementor,gutenberg:Gutenberg,framer:Framer,webflow:Webflow,hubspot:HubSpot,figma:Figma,gsap:GSAP,bricks:Bricks,modx:MODX" | split: ',' -%}
-      {%- for l in logos %}{%- assign p = l | split: ':' -%}
-      <li>{% if p[0] == 'OC' %}<span class="glyph" aria-hidden="true">OC</span>{% else %}<img src="{{ '/assets/icons/' | append: p[0] | append: '.svg' | relative_url }}" alt="" width="26" height="26">{% endif %}{{ p[1] }}</li>
-      {%- endfor %}
-    </ul>
-  </div>
-</section>
-
 <section class="sec sec--surface" aria-labelledby="work-title">
   <div class="wrap">
     <div class="sec__head">
@@ -84,6 +68,40 @@
       <span class="mono" style="color:var(--muted);font-size:.85rem">06 / {{ site.data.cases.size }}</span>
       <a class="btn btn--primary" href="{{ L | append: '/work/' | relative_url }}">{{ h.work.more }}</a>
     </div>
+  </div>
+</section>
+
+<section class="sec sec--tight" aria-labelledby="pf-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <h2 id="pf-title" class="h2">{{ h.platforms.title }}</h2>
+      </div>
+    </div>
+    <ul class="logos">
+      {%- assign logos = "wordpress:WordPress,woocommerce:WooCommerce,OC:OpenCart,elementor:Elementor,gutenberg:Gutenberg,framer:Framer,webflow:Webflow,hubspot:HubSpot,figma:Figma,gsap:GSAP,bricks:Bricks,modx:MODX" | split: ',' -%}
+      {%- for l in logos %}{%- assign p = l | split: ':' -%}
+      <li>{% if p[0] == 'OC' %}<span class="glyph" aria-hidden="true">OC</span>{% else %}<img src="{{ '/assets/icons/' | append: p[0] | append: '.svg' | relative_url }}" alt="" width="26" height="26">{% endif %}{{ p[1] }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="sec sec--dark" aria-labelledby="why-title">
+  <div class="wrap">
+    <div class="sec__head sec__head--stack">
+      <p class="eyebrow eyebrow--dark">{{ h.why.eyebrow }}</p>
+      <h2 id="why-title" class="h2">{{ h.why.title }} <span class="soft">{{ h.why.title_soft }}</span></h2>
+    </div>
+    <ul class="why">
+      {%- for w in h.why.items %}
+      <li class="why__item">
+        <span class="why__n">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+        <h3>{{ w.title }}</h3>
+        <p>{{ w.text }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
   </div>
 </section>
 
@@ -109,7 +127,6 @@
     </ol>
   </div>
 </section>
-
 
 <section class="sec" aria-labelledby="price-title">
   <div class="wrap">

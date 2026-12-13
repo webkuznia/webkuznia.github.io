@@ -53,10 +53,10 @@ close:
 
 home:
   hero:
-    title_a: "Websites and online stores"
-    title_em: "that bring in customers."
+    title_a: "We build websites"
+    title_em: "that turn visitors into customers."
     title_b: ""
-    lead: "New sites, redesigns, online stores, bug fixes, payment system and CRM integrations."
+    lead: "Websites, online stores and digital solutions for business. From design to launch and ongoing support."
     cta2: "See the work"
     facts:
       - { n: "100+", l: "sites launched" }
@@ -94,6 +94,15 @@ home:
     highlight: "code|breaks"
     name: "Volodymyr Briatko"
     role: "Founder and lead developer"
+  why:
+    eyebrow: "Why us"
+    title: "Four reasons"
+    title_soft: "to work with us."
+    items:
+      - { title: "Straight to the developer", text: "You talk to the person building your site. No managers, no middlemen, nothing lost in translation." }
+      - { title: "A fixed price up front", text: "A written estimate with scope, price and timeline. The price holds unless the scope changes." }
+      - { title: "30 days of free fixes", text: "After launch we stay on call and fix any bugs for free for a full month." }
+      - { title: "The site is yours", text: "Code, admin, domain and hosting are set up in your name. No lock-in to the studio." }
   reviews:
     eyebrow: "Reviews"
     title: "What clients say"
@@ -197,6 +206,7 @@ services_page:
         - { title: "Hourly tasks", text: "Pay only for the hours a task takes, logged and reported." }
 
 work_page:
+  cases_title: "All projects"
   hero:
     crumb: "Work"
     eyebrow: "Selected work"
@@ -247,6 +257,7 @@ process_page:
       - { title: "A short manual", text: "A video or notes on how to edit what you'll edit most." }
 
 pricing_page:
+  plans_title: "Website development prices"
   hero:
     crumb: "Pricing"
     eyebrow: "Pricing"
@@ -321,6 +332,8 @@ contacts_page:
       - { n: "EN · UA", l: "languages" }
   tg_label: "Telegram"
   tg_note: "Fastest reply, voice notes welcome"
+  wa_label: "WhatsApp"
+  wa_note: "Message or call, handy from your phone"
   mail_label: "Email"
   mail_note: "For briefs, files and documents"
   gh_label: "GitHub"

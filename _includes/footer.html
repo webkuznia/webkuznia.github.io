@@ -4,6 +4,7 @@
       <p class="site-footer__statement">{{ t.footer.statement }}</p>
       <div class="site-footer__contact">
         <a class="btn btn--accent" href="https://t.me/{{ site.contact.telegram }}" target="_blank" rel="noopener">Telegram @{{ site.contact.telegram }}</a>
+        <a class="btn btn--ghost-dark" href="https://wa.me/{{ site.contact.whatsapp }}" target="_blank" rel="noopener"><img src="{{ '/assets/icons/whatsapp.svg' | relative_url }}" alt="" width="18" height="18"> WhatsApp {{ site.contact.phone }}</a>
         <a class="btn btn--ghost-dark" href="mailto:{{ site.contact.email }}"><img src="{{ '/assets/icons/gmail.svg' | relative_url }}" alt="" width="18" height="18"> {{ site.contact.email }}</a>
       </div>
     </div>
@@ -29,6 +30,7 @@
         <ul>
           <li><a class="link-dark" href="{{ site.contact.github }}" target="_blank" rel="noopener">GitHub</a></li>
           <li><a class="link-dark" href="https://t.me/{{ site.contact.telegram }}" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a class="link-dark" href="https://wa.me/{{ site.contact.whatsapp }}" target="_blank" rel="noopener">WhatsApp</a></li>
           <li><a class="link-dark" href="mailto:{{ site.contact.email }}">Email</a></li>
         </ul>
       </div>

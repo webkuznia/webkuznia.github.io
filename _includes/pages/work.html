@@ -3,8 +3,9 @@
 {%- assign wp = t.work_page -%}
 {% include page-hero.html hero=wp.hero %}
 
-<section class="sec" style="padding-top:0" aria-label="{{ wp.hero.crumb }}">
+<section class="sec" style="padding-top:0" aria-labelledby="cases-title">
   <div class="wrap">
+    <h2 id="cases-title" class="sr">{{ wp.cases_title }}</h2>
     <div class="filter" role="group" aria-label="{{ wp.filter_label }}" data-filter>
       {%- for f in wp.filters %}
       {%- if f.tag == 'all' -%}{%- assign n = site.data.cases.size -%}{%- else -%}{%- assign n = 0 -%}{%- for c in site.data.cases -%}{%- if c.tags contains f.tag -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}{%- endif %}

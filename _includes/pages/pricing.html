@@ -3,8 +3,9 @@
 {%- assign pp = t.pricing_page -%}
 {% include page-hero.html hero=pp.hero %}
 
-<section class="sec" style="padding-top:0" aria-label="{{ pp.hero.crumb }}">
+<section class="sec" style="padding-top:0" aria-labelledby="plans-title">
   <div class="wrap">
+    <h2 id="plans-title" class="sr">{{ pp.plans_title }}</h2>
     {% include plans.html %}
   </div>
 </section>
