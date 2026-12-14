@@ -57,7 +57,7 @@ home:
     title_em: "that turn visitors into customers."
     title_b: ""
     lead: "Websites, online stores and digital solutions for business. From design to launch and ongoing support."
-    cta2: "See the work"
+    cta2: "Message on WhatsApp"
     facts:
       - { n: "100+", l: "sites launched" }
       - { n: "40+", l: "happy clients" }
@@ -71,7 +71,7 @@ home:
     more: "All services"
     items:
       - { title: "Same-day bug fixes", text: "A broken cart, a form that won't send or a white screen. We find the cause and fix it, often the same day.", anchor: "#improve", icons: [], price: "from $25" }
-      - { title: "Landing page", text: "One page for one offer, so ad traffic turns into leads. Fast on a phone, with analytics set up.", anchor: "#build", icons: [framer], price: "from $300" }
+      - { title: "One-page website (landing page)", text: "One page for one offer, so ad traffic turns into leads. Fast on a phone, with analytics set up.", anchor: "#build", icons: [framer], price: "from $300" }
       - { title: "Online store", text: "A WooCommerce or OpenCart store with payments, delivery, ad feeds and orders flowing into your CRM.", anchor: "#stores", icons: [woocommerce], price: "from $1,000" }
       - { title: "Corporate website", text: "A multi-page company site with services, case studies and a blog that your team edits without a developer.", anchor: "#build", icons: [wordpress], price: "from $800" }
   work:
