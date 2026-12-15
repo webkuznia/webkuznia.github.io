@@ -19,7 +19,7 @@ nav:
 
 meta:
   home: { title: "Web development studio for sites and stores", description: "Websites, landing pages and online stores on WordPress, WooCommerce, OpenCart, Framer and more. Redesigns, bug fixes, payment and CRM integrations. Building for the web since 2018." }
-  services: { title: "Services", description: "New sites, landing pages, online stores, redesigns, bug fixes, payment and CRM integrations, Google Ads and tracking, AI-built project rescue and ongoing support." }
+  services: { title: "Services", description: "New sites, landing pages, online stores, redesigns, bug fixes, payment and CRM integrations, Google Ads and tracking, AI integrations (chat assistant, smart search) and ongoing support." }
   work: { title: "Selected work", description: "Live sites built from scratch for agencies, law firms, travel, retail and B2B clients in Australia, the UK, Europe, the US and Ukraine." }
   process: { title: "How we work", description: "From the first message to launch and support: a written estimate, staging previews, fixed milestones and code you own." }
   pricing: { title: "Pricing", description: "Starting prices for landing pages, corporate sites, online stores, fixes and monthly support. A written estimate within one working day." }
@@ -43,7 +43,7 @@ footer:
     - { label: "Fixes and improvements", anchor: "#improve" }
     - { label: "Integrations", anchor: "#connect" }
     - { label: "Google Ads and tracking", anchor: "#grow" }
-    - { label: "AI-built projects", anchor: "#ai" }
+    - { label: "AI integrations", anchor: "#ai" }
 
 close:
   eyebrow: "Next step"
@@ -189,14 +189,14 @@ services_page:
         - { title: "Tag Manager", text: "One clean GTM container instead of scripts pasted into the theme." }
         - { title: "Technical SEO", text: "Speed, markup, sitemaps, redirects and clean URLs." }
     - id: ai
-      title: "AI and vibe coding"
-      text: "Built something with Claude, Cursor or Lovable? We make it safe to put in front of customers."
+      title: "AI integrations"
+      text: "We connect AI to your website: an assistant answers your customers, and search understands plain-language queries."
       icons: [claude, cursor, vercel, github]
       items:
-        - { title: "Prototype rescue", text: "Review of AI-written code, fixes for security holes, broken builds and dead ends." }
+        - { title: "Chat assistant on your site", text: "Answers customer questions 24/7 from your own data: services, prices, products, delivery. Hands tricky ones over to you.", price: "from $75" }
+        - { title: "AI-powered smart search", text: "Search that understands plain language and typos: “warm kids’ jacket under $50” finds the right products.", price: "from $100" }
+        - { title: "AI prototype rescue", text: "Built something with Claude, Cursor or Lovable? We review the code, close security holes and get it to launch.", price: "from $50" }
         - { title: "Fast builds with AI", text: "We use AI tools ourselves, so a landing page can be live in days, reviewed by a human." }
-        - { title: "AI features", text: "Chat, content generation and assistants connected to your site through the API." }
-        - { title: "Deploy and hosting", text: "From a local folder to a live domain on Vercel, GitHub Pages or your hosting." }
     - id: care
       title: "Support and care"
       text: "A developer on call for a fixed monthly fee instead of a search every time something breaks."
