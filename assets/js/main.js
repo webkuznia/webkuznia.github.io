@@ -47,17 +47,4 @@
     addEventListener('resize', update);
     update();
   });
-
-  // Work filter
-  const filter = document.querySelector('[data-filter]');
-  if (filter) {
-    const cards = [...document.querySelectorAll('[data-tags]')];
-    filter.addEventListener('click', (e) => {
-      const b = e.target.closest('button');
-      if (!b) return;
-      filter.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-      const tag = b.dataset.tag;
-      cards.forEach((c) => c.classList.toggle('is-hidden', tag !== 'all' && !c.dataset.tags.split(' ').includes(tag)));
-    });
-  }
 })();

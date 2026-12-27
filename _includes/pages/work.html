@@ -6,12 +6,6 @@
 <section class="sec" style="padding-top:0" aria-labelledby="cases-title">
   <div class="wrap">
     <h2 id="cases-title" class="sr">{{ wp.cases_title }}</h2>
-    <div class="filter" role="group" aria-label="{{ wp.filter_label }}" data-filter>
-      {%- for f in wp.filters %}
-      {%- if f.tag == 'all' -%}{%- assign n = site.data.cases.size -%}{%- else -%}{%- assign n = 0 -%}{%- for c in site.data.cases -%}{%- if c.tags contains f.tag -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}{%- endif %}
-      <button type="button" data-tag="{{ f.tag }}" aria-pressed="{% if f.tag == 'all' %}true{% else %}false{% endif %}">{{ f.label }}<span>{{ n }}</span></button>
-      {%- endfor %}
-    </div>
     <div class="cases">
       {%- for c in site.data.cases %}
       {% include case-card.html case=c %}

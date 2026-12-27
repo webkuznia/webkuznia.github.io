@@ -1,5 +1,5 @@
 {%- assign c = include.case -%}
-<article class="case" data-tags="{{ c.tags | join: ' ' }}">
+<article class="case">
   <a class="case__link" href="{{ c.url }}" target="_blank" rel="noopener">
     <div class="frame{% if c.long %} frame--scroll{% endif %}">
       <div class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><span>{{ c.domain }}</span></div>

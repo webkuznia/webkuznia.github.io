@@ -216,14 +216,6 @@ work_page:
       - { n: "100+", l: "запущених сайтів" }
       - { n: "14", l: "показано тут" }
       - { n: "6", l: "країн" }
-  filter_label: "Фільтр проєктів"
-  filters:
-    - { tag: all, label: "Усі" }
-    - { tag: wordpress, label: "WordPress" }
-    - { tag: custom, label: "Власний код" }
-    - { tag: elementor, label: "Elementor" }
-    - { tag: framer, label: "Framer" }
-    - { tag: animation, label: "Анімації" }
   nda:
     eyebrow: "Під NDA"
     title: "Магазини, які ми не можемо показати."

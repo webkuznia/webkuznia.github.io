@@ -216,14 +216,6 @@ work_page:
       - { n: "100+", l: "sites launched" }
       - { n: "14", l: "shown here" }
       - { n: "6", l: "countries" }
-  filter_label: "Filter projects"
-  filters:
-    - { tag: all, label: "All" }
-    - { tag: wordpress, label: "WordPress" }
-    - { tag: custom, label: "Custom code" }
-    - { tag: elementor, label: "Elementor" }
-    - { tag: framer, label: "Framer" }
-    - { tag: animation, label: "Animation" }
   nda:
     eyebrow: "Under NDA"
     title: "Stores we can't show."
