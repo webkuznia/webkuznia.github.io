@@ -71,9 +71,9 @@ home:
     more: "All services"
     items:
       - { title: "Same-day bug fixes", text: "A broken cart, a form that won't send or a white screen. We find the cause and fix it, often the same day.", anchor: "#improve", icons: [], price: "from $25" }
-      - { title: "One-page website (landing page)", text: "One page for one offer, so ad traffic turns into leads. Fast on a phone, with analytics set up.", anchor: "#build", icons: [framer], price: "from $200" }
-      - { title: "Online store", text: "A WooCommerce or OpenCart store with payments, delivery, ad feeds and orders flowing into your CRM.", anchor: "#stores", icons: [woocommerce], price: "from $700" }
-      - { title: "Corporate website", text: "A multi-page company site with services, case studies and a blog that your team edits without a developer.", anchor: "#build", icons: [wordpress], price: "from $500" }
+      - { title: "One-page website (landing page)", text: "One page for one offer, so ad traffic turns into leads. Fast on a phone, with analytics set up.", anchor: "#build", icons: [framer], price: "from $250" }
+      - { title: "Online store", text: "A WooCommerce or OpenCart store with payments, delivery, ad feeds and orders flowing into your CRM.", anchor: "#stores", icons: [woocommerce], price: "from $900" }
+      - { title: "Corporate website", text: "A multi-page company site with services, case studies and a blog that your team edits without a developer.", anchor: "#build", icons: [wordpress], price: "from $700" }
   work:
     eyebrow: "Selected work"
     title: "Live sites we built,"
@@ -266,18 +266,18 @@ pricing_page:
   from: "from"
   plans:
     - name: "Landing page"
-      price: "$200"
+      price: "$250"
       note: "One page for one offer, ready for ads."
       points: ["Design in Figma", "Mobile-first build", "Form to email or CRM", "GA4 and GTM setup", "1–2 weeks"]
       cta: "Order a landing page"
     - name: "Corporate site"
-      price: "$500"
+      price: "$700"
       note: "5–10 pages your team can edit."
       points: ["Design for every page", "WordPress or Framer", "Blog and cases", "Two languages on request", "3–5 weeks"]
       cta: "Order a corporate site"
       dark: true
     - name: "Online store"
-      price: "$700"
+      price: "$900"
       note: "WooCommerce or OpenCart, ready to sell."
       points: ["Catalogue and filters", "Payments and delivery", "CRM and feeds", "GA4 e-commerce", "5–10 weeks"]
       cta: "Order an online store"
