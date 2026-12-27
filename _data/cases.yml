@@ -73,6 +73,19 @@
     en: "Black-and-gold personal brand site for a Ukrainian attorney: practice areas, cases and a consultation request on every screen."
     uk: "Персональний сайт адвокатки в чорному із золотом: напрями практики, кейси та запис на консультацію на кожному екрані."
 
+- id: vanda
+  name: Vanda
+  domain: vanda.in.ua
+  url: https://vanda.in.ua/
+  long: true
+  stack: [WordPress, WooCommerce, Custom theme]
+  sector: { en: "Skincare store · Ukraine", uk: "Магазин косметики · Україна" }
+  role: full
+  result: { en: "Shoppers pick products by skincare step, from cleansing to retinol", uk: "Покупець обирає засіб за етапом догляду, від очищення до ретинолу" }
+  desc:
+    en: "WooCommerce store for professional skincare: catalogue, offers, wishlist, blog and two language versions."
+    uk: "Інтернет-магазин професійної косметики на WooCommerce: каталог, акції, список бажань, блог і дві мовні версії."
+
 - id: backflip
   name: Backflip Media
   domain: backflip.media

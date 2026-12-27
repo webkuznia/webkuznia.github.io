@@ -79,7 +79,7 @@ home:
     title: "Live sites we built,"
     title_soft: "mostly from a blank file."
     lead: "Agencies, law firms, travel, retail and B2B. Hover a screen to scroll the real page."
-    more: "All 14 projects"
+    more: "All 15 projects"
   code:
     eyebrow: "Custom code"
     title: "When a plugin doesn't exist,"
@@ -214,7 +214,7 @@ work_page:
     lead: "A selection of the 100+ sites we have launched. Hover a screen to scroll the real page, click to open it live. Some of our best work is under NDA and not shown here."
     facts:
       - { n: "100+", l: "sites launched" }
-      - { n: "14", l: "shown here" }
+      - { n: "15", l: "shown here" }
       - { n: "6", l: "countries" }
   nda:
     eyebrow: "Under NDA"
