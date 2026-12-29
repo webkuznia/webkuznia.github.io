@@ -228,6 +228,7 @@ a.lang__item:hover { color: var(--ink); background: var(--surface-2); }
 .facts dt { font-size: clamp(1.7rem, 2.6vw, 2.4rem); font-weight: 600; letter-spacing: -.04em; line-height: 1.05; }
 .facts dd { font: 500 .74rem/1.35 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-top: 6px; max-width: 16ch; }
 .facts--compact { grid-template-columns: repeat(3, auto); }
+.facts--compact:not(:has(> :nth-child(3))) { grid-template-columns: repeat(2, auto); }
 .hero__shots { margin-top: auto; padding-top: clamp(32px, 6vh, 64px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); align-items: end; }
 
 .hero__shots .frame__view { aspect-ratio: 16 / 8.2; }

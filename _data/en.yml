@@ -211,10 +211,9 @@ work_page:
     crumb: "Work"
     eyebrow: "Selected work"
     title: "Websites we have built."
-    lead: "A selection of the 100+ sites we have launched. Hover a screen to scroll the real page, click to open it live. Some of our best work is under NDA and not shown here."
+    lead: "We have launched 100+ websites. Hover a screen to scroll the real page, click to open it live. Some of our best work is under NDA and not shown here."
     facts:
       - { n: "100+", l: "sites launched" }
-      - { n: "15", l: "shown here" }
       - { n: "6", l: "countries" }
   nda:
     eyebrow: "Under NDA"
