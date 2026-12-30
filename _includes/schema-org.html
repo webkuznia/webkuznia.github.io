@@ -6,7 +6,7 @@
   "name": "{{ site.title }}",
   "url": "{{ '/' | absolute_url }}",
   "logo": "{{ '/assets/logo/webkuznia-avatar-512.png' | absolute_url }}",
-  "image": "{{ '/assets/share.jpg' | absolute_url }}",
+  "image": "{{ '/assets/share-' | append: page.lang | append: '.jpg' | absolute_url }}",
   "description": {{ t.meta.home.description | jsonify }},
   "foundingDate": "{{ site.since }}",
   "email": "mailto:{{ site.contact.email }}",
